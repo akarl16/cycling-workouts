@@ -1,0 +1,19 @@
+workouts/90min/mixed-base-hits-90.json
+  s_5e83b1eb5f6f51::t_53776dd00d4d69 6-292
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5974bc7563fe9a8586098399443385beb55766e1",
+  "prompts": {},
+  "sessions": {
+    "s_5e83b1eb5f6f51": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21dcb-da1d-7ba0-9123-db9f3f0a59e4",
+        "model": "unknown"
+      },
+      "human_author": "Adam Karl <akarl16@gmail.com>"
+    }
+  }
+}
