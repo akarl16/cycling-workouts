@@ -3,6 +3,171 @@
   "name": "Over the Edge",
   "description": "60-minute high-intensity workout featuring on/off intervals, single-leg drills, time trials, and multiple pullover efforts with varied intensity levels",
   "totalDuration": 3600,
+  "videos": [
+    {
+      "id": "video-jake-reese-make-it",
+      "name": "Jake Reese - Make It",
+      "youtubeUrl": "https://www.youtube.com/watch?v=mRKTzDAFCEc",
+      "startTime": 0,
+      "triggerIntervalId": "warmup-z1",
+      "endIntervalId": "warmup-z1",
+      "endOffset": 174
+    },
+    {
+      "id": "video-leony-don-t-worry",
+      "name": "Leony - Don't Worry",
+      "youtubeUrl": "https://www.youtube.com/watch?v=qlQftRqSLUw",
+      "startTime": 0,
+      "triggerIntervalId": "warmup-z1",
+      "triggerOffset": 174,
+      "endIntervalId": "warmup-z1"
+    },
+    {
+      "id": "video-curio-ten-feet",
+      "name": "Curio ft. Lucy, Daxten - Ten Feet (Daxten Remix)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=OEG1DnsuJqY",
+      "startTime": 0,
+      "triggerIntervalId": "warmup-z2",
+      "endIntervalId": "warmup-z3"
+    },
+    {
+      "id": "video-chiara-nova-supersonic",
+      "name": "Chiara Nova - Supersonic",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zzqnPOfvnFg",
+      "startTime": 0,
+      "triggerIntervalId": "off-1-block-on-off-block-1-rep-1",
+      "endIntervalId": "on-2-block-on-off-block-1-rep-1"
+    },
+    {
+      "id": "video-sofi-tukker-bread",
+      "name": "SOFI TUKKER - Bread (Live from My Den)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fGYDZAJCTbs",
+      "startTime": 0,
+      "triggerIntervalId": "off-3-block-on-off-block-1-rep-1",
+      "endIntervalId": "on-4-block-on-off-block-1-rep-1"
+    },
+    {
+      "id": "video-american-authors-wrong-about-you",
+      "name": "American Authors - Wrong About You",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8MzuBwSWqvI",
+      "startTime": 0,
+      "triggerIntervalId": "recover-1",
+      "endIntervalId": "recover-1"
+    },
+    {
+      "id": "video-melissa-etheridge-on-broadway",
+      "name": "Melissa Etheridge - On Broadway",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ey53Cnt6Y-I",
+      "startTime": 0,
+      "triggerIntervalId": "single-leg-left-block-single-leg-drills-rep-1",
+      "endIntervalId": "single-leg-right-block-single-leg-drills-rep-2"
+    },
+    {
+      "id": "video-bailey-grey-man",
+      "name": "Bailey Grey - MAN,",
+      "youtubeUrl": "https://www.youtube.com/watch?v=B2_3uJ_8gY8",
+      "startTime": 0,
+      "triggerIntervalId": "time-trial-1",
+      "endIntervalId": "time-trial-1"
+    },
+    {
+      "id": "video-dirtywknd-dirty-weekend",
+      "name": "Dirtywknd - Dirty Weekend (AronChupa Remix)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=iBt44vO0G3E",
+      "startTime": 3,
+      "triggerIntervalId": "recover-2",
+      "endIntervalId": "recover-2"
+    },
+    {
+      "id": "video-filter-hey-man-nice-shot",
+      "name": "Filter - Hey Man, Nice Shot",
+      "youtubeUrl": "https://www.youtube.com/watch?v=o9mJ82x_l-E",
+      "startTime": 0,
+      "triggerIntervalId": "steady-1-block-pullover-block-1-rep-1",
+      "endIntervalId": "pullover-1-block-pullover-block-1-rep-1",
+      "endOffset": 23
+    },
+    {
+      "id": "video-trinix-video-game",
+      "name": "TRINIX - Video Game",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pgywMM10ioc",
+      "startTime": 0,
+      "triggerIntervalId": "recover-3",
+      "endIntervalId": "recover-3"
+    },
+    {
+      "id": "video-nf-hope",
+      "name": "NF - HOPE",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tsmPCi7NKrg",
+      "startTime": 38,
+      "triggerIntervalId": "steady-2-block-pullover-block-2-rep-1",
+      "endIntervalId": "recover-4",
+      "endOffset": 26
+    },
+    {
+      "id": "video-lucky-dropout-wouldn-t-it-be-nice",
+      "name": "Lucky Dropout & MAYLYN - Wouldn't It Be Nice",
+      "youtubeUrl": "https://www.youtube.com/watch?v=raeT9g0NjfU",
+      "startTime": 10,
+      "triggerIntervalId": "recover-4",
+      "triggerOffset": 26,
+      "endIntervalId": "steady-3-block-pullover-block-3-rep-1",
+      "endOffset": 22
+    },
+    {
+      "id": "video-ac-dc-it-s-a-long-way-to-the-top",
+      "name": "AC/DC - It's a Long Way to the Top",
+      "youtubeUrl": "https://www.youtube.com/watch?v=g-qkY2yj4_A",
+      "startTime": 0,
+      "triggerIntervalId": "steady-3-block-pullover-block-3-rep-1",
+      "triggerOffset": 22,
+      "endIntervalId": "recover-5",
+      "endOffset": 15
+    },
+    {
+      "id": "video-satv-music-brand-new-day",
+      "name": "SATV Music - Brand New Day",
+      "youtubeUrl": "https://www.youtube.com/watch?v=eQSewHeZQoY",
+      "startTime": 0,
+      "triggerIntervalId": "recover-5",
+      "triggerOffset": 15,
+      "endIntervalId": "recover-5"
+    },
+    {
+      "id": "video-guns-n-roses-welcome-to-the-jungle",
+      "name": "Guns N' Roses - Welcome to the Jungle",
+      "youtubeUrl": "https://www.youtube.com/watch?v=o1tj2zJ2Wvg",
+      "startTime": 0,
+      "triggerIntervalId": "steady-4-block-pullover-block-4-rep-1",
+      "endIntervalId": "recover-6",
+      "endOffset": 23
+    },
+    {
+      "id": "video-mouse-rat-the-pit",
+      "name": "Mouse Rat - The Pit",
+      "youtubeUrl": "https://www.youtube.com/watch?v=vUcE01V7LZI",
+      "startTime": 0,
+      "triggerIntervalId": "recover-6",
+      "triggerOffset": 23,
+      "endIntervalId": "recover-6"
+    },
+    {
+      "id": "video-the-killers-miss-atomic-bomb",
+      "name": "The Killers - Miss Atomic Bomb",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Qok9Ialei4c",
+      "startTime": 0,
+      "triggerIntervalId": "time-trial-2",
+      "endIntervalId": "time-trial-2"
+    },
+    {
+      "id": "video-straight-no-chaser-rhythm-of-love",
+      "name": "Straight No Chaser - Rhythm of Love / Can't Help Falling in Love",
+      "youtubeUrl": "https://www.youtube.com/watch?v=wFVQBIyhpbU",
+      "startTime": 6,
+      "triggerIntervalId": "spindown-z1",
+      "endIntervalId": "spindown-z1"
+    }
+  ],
   "sequence": [
     {
       "type": "interval",
@@ -239,7 +404,7 @@
       "type": "interval",
       "id": "time-trial-2",
       "name": "Smooth time trial",
-      "duration": 240,
+      "duration": 285,
       "powerZoneRange": {
         "start": "3",
         "end": "4"
@@ -247,17 +412,9 @@
     },
     {
       "type": "interval",
-      "id": "spindown-z2",
-      "name": "Spindown",
-      "duration": 60,
-      "powerZone": "Z2",
-      "cadence": 105
-    },
-    {
-      "type": "interval",
       "id": "spindown-z1",
       "name": "Spindown",
-      "duration": 120,
+      "duration": 135,
       "powerZone": "Z1"
     }
   ]
