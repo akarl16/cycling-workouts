@@ -1,0 +1,22 @@
+workouts/60min/over-the-edge-60.json
+  s_3521c538123831::t_af273638d8833a 6-7,17-23,56-73,82-105,116-123,126-127,137-160,169-170
+  s_3521c538123831::t_077de9ad29917a 8-16,24-25,42-47
+  s_3521c538123831::t_8ed87bc189dbcc 407,417
+  s_3521c538123831::t_8e1e62685ea4ca 26-41,48-55,74-81,106-115,124-125,128-136,161-168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "46a0b421c8d4e49e76eae091914a20cc212e3001",
+  "prompts": {},
+  "sessions": {
+    "s_3521c538123831": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22de8-9f4e-7be3-a95c-4e4933d461d0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Adam Karl <akarl16@gmail.com>"
+    }
+  }
+}
