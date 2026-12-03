@@ -1,0 +1,21 @@
+workouts/50min/the-speederator-50.json
+  s_2baadd6fd336d8::t_f516e65bad6d90 4,6-7,18-26,133-143,177-194,369,374,376-388,393-397,401,403,408-412,416,418,423-427,432-433
+  s_2baadd6fd336d8::t_93cbebe46b84e2 1-3,5,195-368,370-373,375,389-392,398-400,402,404-407,413-415,417,419-422,428-431,434-438
+  s_2baadd6fd336d8::t_80a1e45d6a4edf 8-17,27-132,144-176
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ca80c11985d24fcebf08947a560009f73fd2c94f",
+  "prompts": {},
+  "sessions": {
+    "s_2baadd6fd336d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a238ae-c55c-71e3-bde2-822e1f3a679c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Adam Karl <akarl16@gmail.com>"
+    }
+  }
+}
