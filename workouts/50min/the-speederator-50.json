@@ -1,0 +1,438 @@
+{
+  "id": "the-speederator-50",
+  "name": "The Speederator",
+  "description": "Progressive cadence sets at 110, 115, and 120 rpm, followed by a tempo breather, a switchable Z1/Z7 sprint set, and a spindown.",
+  "totalDuration": 3000,
+  "videos": [
+    {
+      "id": "video-jumpstarted",
+      "name": "Jumpstarted",
+      "youtubeUrl": "https://www.youtube.com/watch?v=MnCRJ-nXb_w",
+      "startTime": 0,
+      "triggerIntervalId": "warmup-easy",
+      "endIntervalId": "build-1",
+      "endOffset": 13,
+      "audioSource": "spotify"
+    },
+    {
+      "id": "video-sirens-of-the-sea",
+      "name": "Sirens of the Sea (DJ ALIZEE Remix)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ZDwyGStdM-0",
+      "startTime": 0,
+      "triggerIntervalId": "build-1",
+      "triggerOffset": 13,
+      "endIntervalId": "recover-after-build",
+      "endOffset": 26,
+      "audioSource": "video"
+    },
+    {
+      "id": "video-chemistry",
+      "name": "Chemistry",
+      "youtubeUrl": "https://www.youtube.com/watch?v=y_U6mwD4VyY",
+      "startTime": 0,
+      "triggerIntervalId": "recover-after-build",
+      "triggerOffset": 26,
+      "endIntervalId": "recover-after-build",
+      "endOffset": 119,
+      "audioSource": "spotify"
+    },
+    {
+      "id": "video-cabin-fever",
+      "name": "Cabin Fever",
+      "youtubeUrl": "https://www.youtube.com/watch?v=n_cLj2FKz6A",
+      "startTime": 0,
+      "triggerIntervalId": "recover-after-build",
+      "triggerOffset": 119,
+      "endIntervalId": "skill-set-1-recover-block-skill-set-1-rep-3",
+      "endOffset": 3,
+      "audioSource": "spotify"
+    },
+    {
+      "id": "video-we-dont-talk-about-bruno",
+      "name": "We Don't Talk About Bruno",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Cs0F7pBtrA4",
+      "startTime": 0,
+      "triggerIntervalId": "skill-set-1-recover-block-skill-set-1-rep-3",
+      "triggerOffset": 3,
+      "endIntervalId": "skill-set-1-effort-block-skill-set-1-rep-6",
+      "audioSource": "spotify"
+    },
+    {
+      "id": "video-whip-it",
+      "name": "Whip It",
+      "youtubeUrl": "https://www.youtube.com/watch?v=NvIqXzujruQ",
+      "startTime": 0,
+      "triggerIntervalId": "skill-set-1-recover-block-skill-set-1-rep-6",
+      "endIntervalId": "recover-after-skill-set-1",
+      "endOffset": 64,
+      "audioSource": "spotify"
+    },
+    {
+      "id": "video-drumbone",
+      "name": "Drumbone",
+      "youtubeUrl": "https://www.youtube.com/watch?v=x5N7Q4ZgC4Y",
+      "startTime": 0,
+      "triggerIntervalId": "recover-after-skill-set-1",
+      "triggerOffset": 64,
+      "endIntervalId": "skill-set-2-recover-block-skill-set-2-rep-2",
+      "endOffset": 8,
+      "audioSource": "spotify"
+    },
+    {
+      "id": "video-take-down",
+      "name": "Take Down",
+      "youtubeUrl": "https://www.youtube.com/watch?v=52oEgq6YA90",
+      "startTime": 0,
+      "triggerIntervalId": "skill-set-2-recover-block-skill-set-2-rep-2",
+      "triggerOffset": 8,
+      "endIntervalId": "skill-set-2-effort-block-skill-set-2-rep-5",
+      "endOffset": 28,
+      "audioSource": "spotify"
+    },
+    {
+      "id": "video-riverboat-queen",
+      "name": "Riverboat Queen",
+      "youtubeUrl": "https://www.youtube.com/watch?v=mAZ1CSsI3VQ",
+      "startTime": 0,
+      "triggerIntervalId": "skill-set-2-effort-block-skill-set-2-rep-5",
+      "triggerOffset": 28,
+      "endIntervalId": "skill-set-2-recover-block-skill-set-2-rep-8",
+      "endOffset": 2,
+      "audioSource": "spotify"
+    },
+    {
+      "id": "video-animal",
+      "name": "Animal",
+      "youtubeUrl": "https://www.youtube.com/watch?v=m7k9UMcHbr0",
+      "startTime": 0,
+      "triggerIntervalId": "skill-set-2-recover-block-skill-set-2-rep-8",
+      "triggerOffset": 2,
+      "endIntervalId": "recover-after-skill-set-2",
+      "audioSource": "spotify"
+    },
+    {
+      "id": "video-the-power-of-love",
+      "name": "The Power of Love",
+      "youtubeUrl": "https://www.youtube.com/watch?v=vZQo0EId0sY",
+      "startTime": 0,
+      "triggerIntervalId": "skill-set-3-effort-block-skill-set-3-rep-1",
+      "endIntervalId": "skill-set-3-effort-block-skill-set-3-rep-4",
+      "endOffset": 19,
+      "audioSource": "spotify"
+    },
+    {
+      "id": "video-brand-new-key",
+      "name": "Brand New Key",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-mXlW9LytYo",
+      "startTime": 0,
+      "triggerIntervalId": "skill-set-3-effort-block-skill-set-3-rep-4",
+      "triggerOffset": 19,
+      "endIntervalId": "tempo-breather",
+      "endOffset": 6,
+      "audioSource": "spotify"
+    },
+    {
+      "id": "video-radio-ga-ga",
+      "name": "Radio Ga Ga (Live Aid)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=V8lBxflbVuk",
+      "startTime": 20,
+      "triggerIntervalId": "tempo-breather",
+      "triggerOffset": 6,
+      "endIntervalId": "sprint-set",
+      "endOffset": 1,
+      "audioSource": "video"
+    },
+    {
+      "id": "video-sueltate",
+      "name": "Suéltate",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6Sr9az-fcmY",
+      "startTime": 0,
+      "triggerIntervalId": "sprint-set",
+      "triggerOffset": 1,
+      "endIntervalId": "spindown-easy",
+      "endOffset": 2,
+      "audioSource": "spotify"
+    },
+    {
+      "id": "video-graceland-gates",
+      "name": "Graceland Gates",
+      "youtubeUrl": "https://www.youtube.com/watch?v=myc3If2GAX4",
+      "startTime": 0,
+      "triggerIntervalId": "spindown-easy",
+      "triggerOffset": 2,
+      "endIntervalId": "spindown-recover-2",
+      "endOffset": 22,
+      "audioSource": "spotify"
+    },
+    {
+      "id": "video-grateful",
+      "name": "Grateful",
+      "youtubeUrl": "https://www.youtube.com/watch?v=SLZscqyuFY4",
+      "startTime": 0,
+      "triggerIntervalId": "spindown-recover-2",
+      "triggerOffset": 22,
+      "endIntervalId": "cooldown-z1",
+      "endOffset": 100,
+      "audioSource": "spotify"
+    }
+  ],
+  "spotifyCues": [
+    {
+      "id": "cue-chemistry",
+      "name": "Chemistry",
+      "triggerIntervalId": "recover-after-build",
+      "triggerOffset": 26,
+      "trackUri": "spotify:track:5Bzuy1gl4iMvoA8qRXLMyF"
+    },
+    {
+      "id": "cue-sueltate",
+      "name": "Suéltate",
+      "triggerIntervalId": "sprint-set",
+      "triggerOffset": 1,
+      "trackUri": "spotify:track:3nUcCMjX6up5Ik95sTpNU0"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "interval",
+      "id": "warmup-easy",
+      "name": "Warmup",
+      "duration": 120,
+      "powerZone": 1
+    },
+    {
+      "type": "interval",
+      "id": "warmup-z2",
+      "name": "Warmup Z2",
+      "duration": 120,
+      "powerZone": 2
+    },
+    {
+      "type": "interval",
+      "id": "build-1",
+      "name": "Build Z2",
+      "duration": 30,
+      "powerZone": 2
+    },
+    {
+      "type": "interval",
+      "id": "build-2",
+      "name": "Build Z3",
+      "duration": 30,
+      "powerZone": 3
+    },
+    {
+      "type": "interval",
+      "id": "build-3",
+      "name": "Build Z2",
+      "duration": 30,
+      "powerZone": 2
+    },
+    {
+      "type": "interval",
+      "id": "build-4",
+      "name": "Build Z3+",
+      "duration": 30,
+      "powerZone": "Z3+"
+    },
+    {
+      "type": "interval",
+      "id": "build-5",
+      "name": "Build Z2",
+      "duration": 30,
+      "powerZone": 2
+    },
+    {
+      "type": "interval",
+      "id": "build-6",
+      "name": "Build Z4",
+      "duration": 30,
+      "powerZone": 4
+    },
+    {
+      "type": "interval",
+      "id": "build-7",
+      "name": "Build Z2",
+      "duration": 30,
+      "powerZone": 2
+    },
+    {
+      "type": "interval",
+      "id": "build-8",
+      "name": "Build Z5",
+      "duration": 30,
+      "powerZone": 5
+    },
+    {
+      "type": "interval",
+      "id": "recover-after-build",
+      "name": "Recover",
+      "duration": 120,
+      "powerZone": 1
+    },
+    {
+      "type": "block",
+      "id": "skill-set-1",
+      "name": "Skill Set 1",
+      "repetitions": 8,
+      "intervals": [
+        {
+          "id": "skill-set-1-effort",
+          "name": "Z3 @ 110 rpm",
+          "duration": 30,
+          "powerZone": 3,
+          "cadence": 110
+        },
+        {
+          "id": "skill-set-1-recover",
+          "name": "Recover",
+          "duration": 30,
+          "powerZone": 1
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "recover-after-skill-set-1",
+      "name": "Recover",
+      "duration": 120,
+      "powerZone": 1
+    },
+    {
+      "type": "block",
+      "id": "skill-set-2",
+      "name": "Skill Set 2",
+      "repetitions": 8,
+      "intervals": [
+        {
+          "id": "skill-set-2-effort",
+          "name": "Z4 @ 115 rpm",
+          "duration": 30,
+          "powerZone": 4,
+          "cadence": 115
+        },
+        {
+          "id": "skill-set-2-recover",
+          "name": "Recover",
+          "duration": 30,
+          "powerZone": 1
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "recover-after-skill-set-2",
+      "name": "Recover",
+      "duration": 120,
+      "powerZone": 1
+    },
+    {
+      "type": "block",
+      "id": "skill-set-3",
+      "name": "Skill Set 3",
+      "repetitions": 4,
+      "intervals": [
+        {
+          "id": "skill-set-3-effort",
+          "name": "Z5 @ 120 rpm",
+          "duration": 20,
+          "powerZone": 5,
+          "cadence": 120
+        },
+        {
+          "id": "skill-set-3-recover",
+          "name": "Recover",
+          "duration": 40,
+          "powerZone": 1
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "recover-after-skill-set-3",
+      "name": "Recover",
+      "duration": 90,
+      "powerZone": 1
+    },
+    {
+      "type": "interval",
+      "id": "tempo-breather",
+      "name": "Tempo breather",
+      "duration": 240,
+      "powerZone": 3,
+      "cadence": 90
+    },
+    {
+      "type": "interval",
+      "id": "recover-before-sprints",
+      "name": "Recover",
+      "duration": 40,
+      "powerZone": 1
+    },
+    {
+      "type": "interval",
+      "id": "sprint-set",
+      "name": "Sprint set",
+      "duration": 200,
+      "powerZone": 1,
+      "alternating": {
+        "powerZoneA": 1,
+        "powerZoneB": 7,
+        "startWithZone": "A"
+      }
+    },
+    {
+      "type": "interval",
+      "id": "spindown-easy",
+      "name": "Spindown",
+      "duration": 45,
+      "powerZone": 1
+    },
+    {
+      "type": "interval",
+      "id": "spindown-z3",
+      "name": "Spindown Z3",
+      "duration": 45,
+      "powerZone": 3,
+      "cadence": 100
+    },
+    {
+      "type": "interval",
+      "id": "spindown-recover-1",
+      "name": "Recover",
+      "duration": 45,
+      "powerZone": 1
+    },
+    {
+      "type": "interval",
+      "id": "spindown-z2-95",
+      "name": "Spindown Z2",
+      "duration": 45,
+      "powerZone": 2,
+      "cadence": 95
+    },
+    {
+      "type": "interval",
+      "id": "spindown-recover-2",
+      "name": "Recover",
+      "duration": 45,
+      "powerZone": 1
+    },
+    {
+      "type": "interval",
+      "id": "spindown-z2-90",
+      "name": "Spindown Z2",
+      "duration": 45,
+      "powerZone": 2,
+      "cadence": 90
+    },
+    {
+      "type": "interval",
+      "id": "cooldown-z1",
+      "name": "Cooldown",
+      "duration": 120,
+      "powerZone": 1
+    }
+  ],
+  "isSample": false
+}
