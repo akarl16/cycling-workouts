@@ -1,0 +1,20 @@
+workouts/90min/rev-your-engine-90.json
+  s_9998580d1d7a17::t_b781e01f520073 14-52
+  s_9998580d1d7a17::t_4cda4059d676f4 5-13,53-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1cd3ee0ef6b46cd002dde0c72b667aba690353f3",
+  "prompts": {},
+  "sessions": {
+    "s_9998580d1d7a17": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2429d-1fc1-7001-94dd-c2a1416d92d5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Adam Karl <akarl16@gmail.com>"
+    }
+  }
+}
