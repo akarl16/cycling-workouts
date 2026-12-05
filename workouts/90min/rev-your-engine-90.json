@@ -2,6 +2,56 @@
   "id": "rev-your-engine-90",
   "name": "Rev your Engine",
   "description": "Imported from CSV",
+  "videos": [
+    {
+      "id": "video-blue-suede-shoes",
+      "name": "Blue Suede Shoes",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Bm5HKlQ6nGM",
+      "startTime": 12,
+      "triggerIntervalId": "interval-32",
+      "endIntervalId": "interval-32",
+      "endOffset": 107
+    },
+    {
+      "id": "video-feel-good-inc",
+      "name": "Feel Good Inc. (Metal Cover)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=yNENVZFHutQ",
+      "startTime": 6,
+      "triggerIntervalId": "long-rev-down-z4-block-long-rev-down-block-rep-1",
+      "triggerOffset": 202,
+      "endIntervalId": "long-rev-down-z3-block-long-rev-down-block-rep-1",
+      "endOffset": 136
+    },
+    {
+      "id": "video-dont-you-worry",
+      "name": "Don't You Worry",
+      "youtubeUrl": "https://www.youtube.com/watch?v=me19SUmWu2s",
+      "startTime": 0,
+      "triggerIntervalId": "long-rev-down-z3-block-long-rev-down-block-rep-1",
+      "triggerOffset": 136,
+      "endIntervalId": "long-rev-down-z3-block-long-rev-down-block-rep-1",
+      "endOffset": 272
+    },
+    {
+      "id": "video-hard-to-handle",
+      "name": "Hard to Handle",
+      "youtubeUrl": "https://www.youtube.com/watch?v=BRcs_OzQb14",
+      "startTime": 0,
+      "triggerIntervalId": "long-rev-down-z2-block-long-rev-down-block-rep-1",
+      "triggerOffset": 164,
+      "endIntervalId": "interval-36",
+      "endOffset": 46
+    },
+    {
+      "id": "video-sugarhigh",
+      "name": "Sugarhigh",
+      "youtubeUrl": "https://www.youtube.com/watch?v=jwIYdlO7yWk",
+      "startTime": 0,
+      "triggerIntervalId": "tempo-revs-z3-block-rev-intervals-block-rep-2",
+      "endIntervalId": "rev-down-1-block-rev-intervals-block-rep-2",
+      "endOffset": 18
+    }
+  ],
   "sequence": [
     {
       "type": "interval",
