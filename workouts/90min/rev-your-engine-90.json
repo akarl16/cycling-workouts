@@ -4,6 +4,162 @@
   "description": "Imported from CSV",
   "videos": [
     {
+      "id": "video-tusk",
+      "name": "Tusk",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ATMR5ettHz8",
+      "startTime": 0,
+      "triggerIntervalId": "interval-1",
+      "endIntervalId": "interval-1",
+      "endOffset": 209
+    },
+    {
+      "id": "video-from-now-on",
+      "name": "From Now On",
+      "youtubeUrl": "https://www.youtube.com/watch?v=KqNuemiNke8",
+      "startTime": 0,
+      "triggerIntervalId": "interval-1",
+      "triggerOffset": 209,
+      "endIntervalId": "interval-3"
+    },
+    {
+      "id": "video-dirty-dancing",
+      "name": "Dirty Dancing",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7lQwojxTnSc",
+      "startTime": 0,
+      "triggerIntervalId": "interval-4",
+      "endIntervalId": "interval-6"
+    },
+    {
+      "id": "video-personal-jesus",
+      "name": "Personal Jesus",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pzAXITkCxG4",
+      "startTime": 0,
+      "triggerIntervalId": "interval-7",
+      "endIntervalId": "interval-9"
+    },
+    {
+      "id": "video-better-when-i-m-dancin",
+      "name": "Better When I'm Dancin'",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pkCyfBibIbI",
+      "startTime": 0,
+      "triggerIntervalId": "interval-10",
+      "endIntervalId": "interval-12"
+    },
+    {
+      "id": "video-almost-there",
+      "name": "Almost There",
+      "youtubeUrl": "https://www.youtube.com/watch?v=FJDfeRT9Tsw",
+      "startTime": 0,
+      "triggerIntervalId": "interval-13",
+      "endIntervalId": "interval-16"
+    },
+    {
+      "id": "video-disco-d",
+      "name": "Disco D",
+      "youtubeUrl": "https://www.youtube.com/watch?v=UEBaYxRaMrk",
+      "startTime": 0,
+      "triggerIntervalId": "interval-17",
+      "endIntervalId": "interval-17"
+    },
+    {
+      "id": "video-rattlesnake-bite",
+      "name": "Rattlesnake Bite",
+      "youtubeUrl": "https://www.youtube.com/watch?v=DrV7qxctBuk",
+      "startTime": 0,
+      "triggerIntervalId": "steady-revs-z3-block-steady-revs-block-rep-1",
+      "endIntervalId": "steady-revs-z4-block-steady-revs-block-rep-1"
+    },
+    {
+      "id": "video-do-right",
+      "name": "Do Right",
+      "youtubeUrl": "https://www.youtube.com/watch?v=4gcD7WSlZqI",
+      "startTime": 0,
+      "triggerIntervalId": "steady-revs-z3-block-steady-revs-block-rep-2",
+      "endIntervalId": "steady-revs-z4-block-steady-revs-block-rep-2"
+    },
+    {
+      "id": "video-black-sheep",
+      "name": "Black Sheep",
+      "youtubeUrl": "https://www.youtube.com/watch?v=5zBUlhcRyWw",
+      "startTime": 0,
+      "triggerIntervalId": "steady-revs-z3-block-steady-revs-block-rep-3",
+      "endIntervalId": "steady-revs-z4-block-steady-revs-block-rep-3"
+    },
+    {
+      "id": "video-lifted",
+      "name": "Lifted",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fUZdAsOZYRk",
+      "startTime": 0,
+      "triggerIntervalId": "steady-revs-z3-block-steady-revs-block-rep-4",
+      "endIntervalId": "steady-revs-z4-block-steady-revs-block-rep-4"
+    },
+    {
+      "id": "video-defying-gravity-musora-session",
+      "name": "Defying Gravity (Musora Session)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_QYRuptS8LE",
+      "startTime": 0,
+      "triggerIntervalId": "steady-revs-z3-block-steady-revs-block-rep-5",
+      "endIntervalId": "steady-revs-z4-block-steady-revs-block-rep-5"
+    },
+    {
+      "id": "video-you-make-it-easy",
+      "name": "You Make It Easy",
+      "youtubeUrl": "https://www.youtube.com/watch?v=HrqBcxzl4m8",
+      "startTime": 0,
+      "triggerIntervalId": "interval-28",
+      "endIntervalId": "interval-28",
+      "endOffset": 162
+    },
+    {
+      "id": "video-free-your-mind",
+      "name": "Free Your Mind",
+      "youtubeUrl": "https://www.youtube.com/watch?v=i7iQbBbMAFE",
+      "startTime": 0,
+      "triggerIntervalId": "interval-28",
+      "triggerOffset": 162,
+      "endIntervalId": "long-rev-up-z2-block-long-rev-up-block-rep-1",
+      "endOffset": 265
+    },
+    {
+      "id": "video-unholy-acraze-remix",
+      "name": "Unholy (ACRAZE Remix)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=rSnjRxdkqbo",
+      "startTime": 0,
+      "triggerIntervalId": "long-rev-up-z2-block-long-rev-up-block-rep-1",
+      "triggerOffset": 265,
+      "endIntervalId": "long-rev-up-z3-block-long-rev-up-block-rep-1",
+      "endOffset": 132
+    },
+    {
+      "id": "video-on-a-rocka",
+      "name": "On A Rocka",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Xr1bqp6ewmU",
+      "startTime": 0,
+      "triggerIntervalId": "long-rev-up-z3-block-long-rev-up-block-rep-1",
+      "triggerOffset": 132,
+      "endIntervalId": "long-rev-up-z3-block-long-rev-up-block-rep-1",
+      "endOffset": 283
+    },
+    {
+      "id": "video-johnny-b-goode",
+      "name": "Johnny B. Goode",
+      "youtubeUrl": "https://www.youtube.com/watch?v=r1fblB85Z5Q",
+      "startTime": 0,
+      "triggerIntervalId": "long-rev-up-z3-block-long-rev-up-block-rep-1",
+      "triggerOffset": 283,
+      "endIntervalId": "long-rev-up-z4-block-long-rev-up-block-rep-1",
+      "endOffset": 153
+    },
+    {
+      "id": "video-give-r",
+      "name": "Give'r",
+      "youtubeUrl": "https://www.youtube.com/watch?v=63XYE51_GDs",
+      "startTime": 0,
+      "triggerIntervalId": "long-rev-up-z4-block-long-rev-up-block-rep-1",
+      "triggerOffset": 153,
+      "endIntervalId": "long-rev-up-z4-block-long-rev-up-block-rep-1"
+    },
+    {
       "id": "video-blue-suede-shoes",
       "name": "Blue Suede Shoes",
       "youtubeUrl": "https://www.youtube.com/watch?v=Bm5HKlQ6nGM",
@@ -11,6 +167,16 @@
       "triggerIntervalId": "interval-32",
       "endIntervalId": "interval-32",
       "endOffset": 107
+    },
+    {
+      "id": "video-burning-love",
+      "name": "Burning Love",
+      "youtubeUrl": "https://www.youtube.com/watch?v=yi5gwMlwFQU",
+      "startTime": 0,
+      "triggerIntervalId": "interval-32",
+      "endIntervalId": "long-rev-down-z4-block-long-rev-down-block-rep-1",
+      "endOffset": 202,
+      "triggerOffset": 107
     },
     {
       "id": "video-feel-good-inc",
@@ -33,6 +199,16 @@
       "endOffset": 272
     },
     {
+      "id": "video-waka-waka-this-time-for-africa",
+      "name": "Waka Waka (This Time for Africa)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Ntn1-SocNiY",
+      "startTime": 0,
+      "triggerIntervalId": "long-rev-down-z3-block-long-rev-down-block-rep-1",
+      "triggerOffset": 272,
+      "endIntervalId": "long-rev-down-z2-block-long-rev-down-block-rep-1",
+      "endOffset": 164
+    },
+    {
       "id": "video-hard-to-handle",
       "name": "Hard to Handle",
       "youtubeUrl": "https://www.youtube.com/watch?v=BRcs_OzQb14",
@@ -43,6 +219,15 @@
       "endOffset": 46
     },
     {
+      "id": "video-crazy-what-love-can-do-a7s-remix",
+      "name": "Crazy What Love Can Do (A7S Remix)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3bHiMHcPpBQ",
+      "startTime": 0,
+      "triggerIntervalId": "interval-36",
+      "endIntervalId": "rev-down-1-block-rev-intervals-block-rep-1",
+      "triggerOffset": 46
+    },
+    {
       "id": "video-sugarhigh",
       "name": "Sugarhigh",
       "youtubeUrl": "https://www.youtube.com/watch?v=jwIYdlO7yWk",
@@ -50,6 +235,49 @@
       "triggerIntervalId": "tempo-revs-z3-block-rev-intervals-block-rep-2",
       "endIntervalId": "rev-down-1-block-rev-intervals-block-rep-2",
       "endOffset": 18
+    },
+    {
+      "id": "video-watch-me-now",
+      "name": "Watch Me Now",
+      "youtubeUrl": "https://www.youtube.com/watch?v=iCMmz70WYvE",
+      "startTime": 0,
+      "triggerIntervalId": "rev-down-1-block-rev-intervals-block-rep-2",
+      "endIntervalId": "rev-down-1-block-rev-intervals-block-rep-3",
+      "triggerOffset": 18
+    },
+    {
+      "id": "video-the-peoples-champ",
+      "name": "The Peoples' Champ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=K8zSHDl9pqI",
+      "startTime": 0,
+      "triggerIntervalId": "tempo-revs-z3-block-rev-intervals-block-rep-4",
+      "endIntervalId": "rev-up-2-block-rev-intervals-block-rep-4"
+    },
+    {
+      "id": "video-gladiator",
+      "name": "Gladiator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=QsrDdI31UIM",
+      "startTime": 0,
+      "triggerIntervalId": "rev-down-1-block-rev-intervals-block-rep-4",
+      "endIntervalId": "rev-down-1-block-rev-intervals-block-rep-5"
+    },
+    {
+      "id": "video-favorite-thing",
+      "name": "Favorite Thing",
+      "youtubeUrl": "https://www.youtube.com/watch?v=LUMBPxdFsYI",
+      "startTime": 0,
+      "triggerIntervalId": "interval-57",
+      "endIntervalId": "interval-58",
+      "endOffset": 39
+    },
+    {
+      "id": "video-yellow-ledbetter",
+      "name": "Yellow Ledbetter",
+      "youtubeUrl": "https://www.youtube.com/watch?v=veK0oeGdxLo",
+      "startTime": 0,
+      "triggerIntervalId": "interval-58",
+      "triggerOffset": 39,
+      "endIntervalId": "interval-58"
     }
   ],
   "sequence": [
