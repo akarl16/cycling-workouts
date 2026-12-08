@@ -1,0 +1,520 @@
+{
+  "id": "rollin-rollin-rollin-60",
+  "name": "Rollin', Rollin', Rollin'",
+  "description": "Two 10-minute tempo blocks with 100 and 65 rpm cadence changes, five 30/30 over-unders, and four 15-second Z6 surges to finish.",
+  "totalDuration": 3600,
+  "videos": [
+    {
+      "id": "video-everybody-wants-to-rule-the-world",
+      "name": "Everybody Wants to Rule the World",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-QArwQDihkM",
+      "startTime": 0,
+      "triggerIntervalId": "i001",
+      "endIntervalId": "i003",
+      "endOffset": 58
+    },
+    {
+      "id": "video-on-the-floor-progressive-house-remix-2026",
+      "name": "On the Floor (Progressive House Remix 2026)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Q88kRKbivos",
+      "startTime": 0,
+      "triggerIntervalId": "i003",
+      "triggerOffset": 58,
+      "endIntervalId": "i006",
+      "endOffset": 50,
+      "audioSource": "video"
+    },
+    {
+      "id": "video-the-drop-ownboss-remix",
+      "name": "The Drop - Ownboss Remix",
+      "youtubeUrl": "https://www.youtube.com/watch?v=j8QKTtnn84E",
+      "startTime": 0,
+      "triggerIntervalId": "i006",
+      "triggerOffset": 50,
+      "endIntervalId": "i009",
+      "endOffset": 36
+    },
+    {
+      "id": "video-i-m-in-miami-trick-album-version-edited",
+      "name": "I'm in Miami Trick - Album Version (Edited)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=EBRhoB5V_fA",
+      "startTime": 0,
+      "triggerIntervalId": "i009",
+      "triggerOffset": 36,
+      "endIntervalId": "i013",
+      "endOffset": 14
+    },
+    {
+      "id": "video-suit",
+      "name": "Suit",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7C3uRqjA8UE",
+      "startTime": 0,
+      "triggerIntervalId": "i013",
+      "triggerOffset": 14,
+      "endIntervalId": "i013"
+    },
+    {
+      "id": "video-the-edge-of-glory",
+      "name": "The Edge of Glory",
+      "youtubeUrl": "https://www.youtube.com/watch?v=QeWBS0JBNzQ",
+      "startTime": 0,
+      "triggerIntervalId": "tempo-endurance-1-block-tempo-endurance-rep-1",
+      "endIntervalId": "tempo-endurance-1-block-tempo-endurance-rep-2",
+      "endOffset": 11
+    },
+    {
+      "id": "video-majesty-with-labrinth-feat-eminem",
+      "name": "Majesty (with Labrinth & feat. Eminem)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=w8XEasHszfY",
+      "startTime": 0,
+      "triggerIntervalId": "tempo-endurance-1-block-tempo-endurance-rep-2",
+      "triggerOffset": 11,
+      "endIntervalId": "tempo-endurance-3-block-tempo-endurance-rep-2",
+      "endOffset": 177
+    },
+    {
+      "id": "video-is-it-gonna-get-any-weirder-reddit-recap",
+      "name": "Is It Gonna Get Any Weirder (Reddit Recap)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Kcr64b12ZP8",
+      "startTime": 0,
+      "triggerIntervalId": "tempo-endurance-3-block-tempo-endurance-rep-2",
+      "triggerOffset": 177,
+      "endIntervalId": "i015",
+      "endOffset": 55
+    },
+    {
+      "id": "video-plunderstruck",
+      "name": "Plunderstruck",
+      "youtubeUrl": "https://www.youtube.com/watch?v=BvNtTbIU0uU",
+      "startTime": 0,
+      "triggerIntervalId": "i015",
+      "triggerOffset": 55,
+      "endIntervalId": "i019",
+      "endOffset": 14
+    },
+    {
+      "id": "video-funky-sundays",
+      "name": "Funky Sundays",
+      "youtubeUrl": "https://www.youtube.com/watch?v=yYRbwvYDlXc",
+      "startTime": 0,
+      "triggerIntervalId": "i019",
+      "triggerOffset": 14,
+      "endIntervalId": "i025",
+      "endOffset": 1
+    },
+    {
+      "id": "video-pump-it",
+      "name": "Pump It",
+      "youtubeUrl": "https://www.youtube.com/watch?v=I57YGTYa3uI",
+      "startTime": 0,
+      "triggerIntervalId": "i025",
+      "triggerOffset": 1,
+      "endIntervalId": "i027",
+      "endOffset": 1
+    },
+    {
+      "id": "video-greyhound",
+      "name": "Greyhound",
+      "youtubeUrl": "https://www.youtube.com/watch?v=NA1qSZXEVos",
+      "startTime": 0,
+      "triggerIntervalId": "i027",
+      "triggerOffset": 1,
+      "endIntervalId": "i031",
+      "endOffset": 41
+    },
+    {
+      "id": "video-giant-with-rag-n-bone-man-purple-disco-machine-remix",
+      "name": "Giant (with Rag'n'Bone Man) - Purple Disco Machine Remix",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1TIIW62s3_I",
+      "startTime": 0,
+      "triggerIntervalId": "i031",
+      "triggerOffset": 41,
+      "endIntervalId": "i033"
+    },
+    {
+      "id": "video-ready-right-now",
+      "name": "Ready Right Now",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3M343Fqlur8",
+      "startTime": 0,
+      "triggerIntervalId": "i034",
+      "endIntervalId": "i034",
+      "endOffset": 102
+    },
+    {
+      "id": "video-cups",
+      "name": "Cups",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-mafIefHJMU",
+      "startTime": 0,
+      "triggerIntervalId": "i034",
+      "triggerOffset": 102,
+      "endIntervalId": "finishing-surges-3-block-finishing-surges-rep-1",
+      "endOffset": 8
+    },
+    {
+      "id": "video-you-re-welcome",
+      "name": "You're Welcome",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8bYaE3gwM0s",
+      "startTime": 0,
+      "triggerIntervalId": "finishing-surges-3-block-finishing-surges-rep-1",
+      "triggerOffset": 8,
+      "endIntervalId": "finishing-surges-3-block-finishing-surges-rep-2",
+      "endOffset": 1
+    },
+    {
+      "id": "video-she",
+      "name": "She",
+      "youtubeUrl": "https://www.youtube.com/watch?v=hFuGRTvUoiQ",
+      "startTime": 0,
+      "triggerIntervalId": "finishing-surges-3-block-finishing-surges-rep-2",
+      "triggerOffset": 1,
+      "endIntervalId": "finishing-surges-3-block-finishing-surges-rep-3",
+      "endOffset": 5
+    },
+    {
+      "id": "video-dead-man-s-curve",
+      "name": "Dead Man's Curve",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-AwFZ6HYumI",
+      "startTime": 0,
+      "triggerIntervalId": "finishing-surges-3-block-finishing-surges-rep-3",
+      "triggerOffset": 5,
+      "endIntervalId": "finishing-surges-3-block-finishing-surges-rep-4",
+      "endOffset": 16
+    },
+    {
+      "id": "video-peace-train",
+      "name": "Peace Train",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0QpjR6-Uuks",
+      "startTime": 0,
+      "triggerIntervalId": "finishing-surges-3-block-finishing-surges-rep-4",
+      "triggerOffset": 16,
+      "endIntervalId": "i035"
+    }
+  ],
+  "spotifyCues": [
+    {
+      "id": "cue-the-drop",
+      "name": "The Drop (Öwnboss Remix)",
+      "triggerIntervalId": "i006",
+      "triggerOffset": 50,
+      "trackUri": "spotify:track:0Sqo0vvIRcIQBD1XuTrH69"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "interval",
+      "id": "i001",
+      "name": "Warmup",
+      "duration": 180,
+      "powerZone": "Z1"
+    },
+    {
+      "type": "interval",
+      "id": "i002",
+      "name": "Warmup",
+      "duration": 60,
+      "powerZone": "Z1",
+      "cadence": 100
+    },
+    {
+      "type": "interval",
+      "id": "i003",
+      "name": "Warmup",
+      "duration": 60,
+      "powerZone": "Z1",
+      "cadence": 65
+    },
+    {
+      "type": "interval",
+      "id": "i004",
+      "name": "Warmup",
+      "duration": 120,
+      "powerZone": "Z2"
+    },
+    {
+      "type": "interval",
+      "id": "i005",
+      "name": "Warmup",
+      "duration": 60,
+      "powerZone": "Z3"
+    },
+    {
+      "type": "interval",
+      "id": "i006",
+      "name": "Warmup",
+      "duration": 60,
+      "powerZone": "Z3",
+      "cadence": 100
+    },
+    {
+      "type": "interval",
+      "id": "i007",
+      "name": "Warmup",
+      "duration": 60,
+      "powerZone": "Z4",
+      "cadence": 65
+    },
+    {
+      "type": "interval",
+      "id": "i008",
+      "name": "Warmup",
+      "duration": 60,
+      "powerZone": "Z4"
+    },
+    {
+      "type": "interval",
+      "id": "i009",
+      "name": "Warmup",
+      "duration": 60,
+      "powerZone": "Z2"
+    },
+    {
+      "type": "interval",
+      "id": "i010",
+      "name": "Warmup",
+      "duration": 60,
+      "powerZone": "Z5"
+    },
+    {
+      "type": "interval",
+      "id": "i011",
+      "name": "Warmup",
+      "duration": 60,
+      "powerZone": "Z2",
+      "cadence": 100
+    },
+    {
+      "type": "interval",
+      "id": "i012",
+      "name": "Warmup",
+      "duration": 60,
+      "powerZone": "Z5",
+      "cadence": 65
+    },
+    {
+      "type": "interval",
+      "id": "i013",
+      "name": "Recover",
+      "duration": 180,
+      "powerZone": "Z1"
+    },
+    {
+      "type": "block",
+      "id": "tempo-endurance",
+      "name": "Tempo Endurance",
+      "repetitions": 2,
+      "intervals": [
+        {
+          "id": "tempo-endurance-1",
+          "name": "Tempo Endurance",
+          "duration": 60,
+          "powerZone": "Z3",
+          "cadence": 100
+        },
+        {
+          "id": "tempo-endurance-2",
+          "name": "Tempo Endurance",
+          "duration": 60,
+          "powerZone": "Z3",
+          "cadence": 65
+        },
+        {
+          "id": "tempo-endurance-3",
+          "name": "Tempo Endurance",
+          "duration": 180,
+          "powerZone": "Z3"
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "i014",
+      "name": "Recover",
+      "duration": 60,
+      "powerZone": "Z1",
+      "cadence": 100
+    },
+    {
+      "type": "interval",
+      "id": "i015",
+      "name": "Recover",
+      "duration": 60,
+      "powerZone": "Z1",
+      "cadence": 65
+    },
+    {
+      "type": "interval",
+      "id": "i016",
+      "name": "Over-unders",
+      "duration": 30,
+      "powerZone": "Z4+"
+    },
+    {
+      "type": "interval",
+      "id": "i017",
+      "name": "Over-unders",
+      "duration": 30,
+      "powerZone": "Z2"
+    },
+    {
+      "type": "interval",
+      "id": "i018",
+      "name": "Over-unders",
+      "duration": 30,
+      "powerZone": "Z4+"
+    },
+    {
+      "type": "interval",
+      "id": "i019",
+      "name": "Over-unders",
+      "duration": 30,
+      "powerZone": "Z2"
+    },
+    {
+      "type": "interval",
+      "id": "i020",
+      "name": "Over-unders",
+      "duration": 30,
+      "powerZone": "Z4+"
+    },
+    {
+      "type": "interval",
+      "id": "i021",
+      "name": "Over-unders",
+      "duration": 30,
+      "powerZone": "Z2"
+    },
+    {
+      "type": "interval",
+      "id": "i022",
+      "name": "Over-unders",
+      "duration": 30,
+      "powerZone": "Z4+",
+      "cadence": 100
+    },
+    {
+      "type": "interval",
+      "id": "i023",
+      "name": "Over-unders",
+      "duration": 30,
+      "powerZone": "Z2",
+      "cadence": 100
+    },
+    {
+      "type": "interval",
+      "id": "i024",
+      "name": "Over-unders",
+      "duration": 30,
+      "powerZone": "Z4+",
+      "cadence": 65
+    },
+    {
+      "type": "interval",
+      "id": "i025",
+      "name": "Over-unders",
+      "duration": 30,
+      "powerZone": "Z2",
+      "cadence": 65
+    },
+    {
+      "type": "interval",
+      "id": "i026",
+      "name": "Recover",
+      "duration": 120,
+      "powerZone": "Z1"
+    },
+    {
+      "type": "interval",
+      "id": "i027",
+      "name": "Tempo Endurance",
+      "duration": 60,
+      "powerZone": "Z3"
+    },
+    {
+      "type": "interval",
+      "id": "i028",
+      "name": "Tempo Endurance",
+      "duration": 60,
+      "powerZone": "Z3",
+      "cadence": 100
+    },
+    {
+      "type": "interval",
+      "id": "i029",
+      "name": "Tempo Endurance",
+      "duration": 60,
+      "powerZone": "Z3",
+      "cadence": 65
+    },
+    {
+      "type": "interval",
+      "id": "i030",
+      "name": "Tempo Endurance",
+      "duration": 180,
+      "powerZone": "Z3"
+    },
+    {
+      "type": "interval",
+      "id": "i031",
+      "name": "Tempo Endurance",
+      "duration": 60,
+      "powerZone": "Z3",
+      "cadence": 100
+    },
+    {
+      "type": "interval",
+      "id": "i032",
+      "name": "Tempo Endurance",
+      "duration": 60,
+      "powerZone": "Z3",
+      "cadence": 65
+    },
+    {
+      "type": "interval",
+      "id": "i033",
+      "name": "Tempo Endurance",
+      "duration": 120,
+      "powerZone": "Z3"
+    },
+    {
+      "type": "interval",
+      "id": "i034",
+      "name": "Recover",
+      "duration": 120,
+      "powerZone": "Z1"
+    },
+    {
+      "type": "block",
+      "id": "finishing-surges",
+      "name": "Finishing Surges",
+      "repetitions": 4,
+      "intervals": [
+        {
+          "id": "finishing-surges-1",
+          "name": "Finishing Surges",
+          "duration": 60,
+          "powerZone": "Z3"
+        },
+        {
+          "id": "finishing-surges-2",
+          "name": "Finishing Surges",
+          "duration": 15,
+          "powerZone": "Z6"
+        },
+        {
+          "id": "finishing-surges-3",
+          "name": "Finishing Surges",
+          "duration": 45,
+          "powerZone": "Z2"
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "i035",
+      "name": "Cooldown",
+      "duration": 180,
+      "powerZone": "Z1"
+    }
+  ],
+  "isSample": false
+}
