@@ -1,0 +1,28 @@
+workouts/60min/rollin-rollin-rollin-60.json
+  s_3521c538123831::t_d991deb630950b 1-5,202-520
+  s_89b69d9b458aab::t_48a048d47be83a 6-201
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1bfb0bb3c494d0f5f410c2eec1219d00a4d2353d",
+  "prompts": {},
+  "sessions": {
+    "s_3521c538123831": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22de8-9f4e-7be3-a95c-4e4933d461d0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Adam Karl <akarl16@gmail.com>"
+    },
+    "s_89b69d9b458aab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25157-b78b-7cc1-97f6-a2ec31df038d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Adam Karl <akarl16@gmail.com>"
+    }
+  }
+}
