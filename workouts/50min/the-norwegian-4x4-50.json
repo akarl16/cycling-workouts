@@ -1,0 +1,480 @@
+{
+  "id": "the-norwegian-4x4-50",
+  "name": "The Norwegian 4x4",
+  "description": "Four 4-minute threshold efforts with small changes in intensity and six minutes of easy spinning and cadence work between them",
+  "totalDuration": 3000,
+  "videos": [
+    {
+      "id": "video-repeat-it",
+      "name": "Repeat It",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Sf9NZF5qBak",
+      "startTime": 0,
+      "triggerIntervalId": "i006",
+      "endIntervalId": "i006"
+    },
+    {
+      "id": "video-when-i-m-gone",
+      "name": "When I'm Gone",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_K3MexWUS4k",
+      "startTime": 0,
+      "triggerIntervalId": "i007",
+      "endIntervalId": "i008",
+      "endOffset": 10
+    },
+    {
+      "id": "video-texas-remix",
+      "name": "Texas - Remix",
+      "youtubeUrl": "https://www.youtube.com/watch?v=FphlTlOwsFk",
+      "startTime": 0,
+      "triggerIntervalId": "i008",
+      "triggerOffset": 10,
+      "endIntervalId": "i008"
+    },
+    {
+      "id": "video-any-way-you-want-it",
+      "name": "Any Way You Want It",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-s7iZNQlx5g",
+      "startTime": 0,
+      "triggerIntervalId": "i009",
+      "endIntervalId": "i012"
+    },
+    {
+      "id": "video-magic-mirror-remix",
+      "name": "Magic Mirror (Remix)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ORX0zWlgBiA",
+      "startTime": 0,
+      "triggerIntervalId": "i013",
+      "endIntervalId": "i013"
+    },
+    {
+      "id": "video-just-dance-metal-version",
+      "name": "Just Dance - Metal Version",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tcTVASUnUEk",
+      "startTime": 0,
+      "triggerIntervalId": "i014-block-effort-1-rep-1",
+      "endIntervalId": "i017-block-effort-1-rep-1"
+    },
+    {
+      "id": "video-hey-child",
+      "name": "Hey Child",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_-esKI3Cv7g",
+      "startTime": 0,
+      "triggerIntervalId": "i018",
+      "endIntervalId": "i019",
+      "endOffset": 112
+    },
+    {
+      "id": "video-catastrophe",
+      "name": "CATastrophe",
+      "youtubeUrl": "https://www.youtube.com/watch?v=kutumaLYK18",
+      "startTime": 0,
+      "triggerIntervalId": "i019",
+      "triggerOffset": 112,
+      "endIntervalId": "i020"
+    },
+    {
+      "id": "video-gloria-80s-arena-rock",
+      "name": "Gloria (80s Arena Rock)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zMPjOh7pVfY",
+      "startTime": 0,
+      "triggerIntervalId": "i021-block-effort-2-rep-1",
+      "endIntervalId": "i024-block-effort-2-rep-1",
+      "endOffset": 54
+    },
+    {
+      "id": "video-size",
+      "name": "Size",
+      "youtubeUrl": "https://www.youtube.com/watch?v=oGAhoSwqMWA",
+      "startTime": 0,
+      "triggerIntervalId": "i024-block-effort-2-rep-1",
+      "triggerOffset": 54,
+      "endIntervalId": "i025"
+    },
+    {
+      "id": "video-hillbilly-rock-hillbilly-roll-dj-r-dnacke-remix",
+      "name": "Hillbilly Rock, Hillbilly Roll - DJ RÖDNACKE REMIX",
+      "youtubeUrl": "https://www.youtube.com/watch?v=evAtoK32RWc",
+      "startTime": 0,
+      "triggerIntervalId": "i026",
+      "endIntervalId": "i027",
+      "endOffset": 10
+    },
+    {
+      "id": "video-festival-of-fantasy",
+      "name": "Festival of Fantasy",
+      "youtubeUrl": "https://www.youtube.com/watch?v=m3B4w-iVaK0",
+      "startTime": 0,
+      "triggerIntervalId": "i027",
+      "triggerOffset": 10,
+      "endIntervalId": "i027",
+      "endOffset": 114
+    },
+    {
+      "id": "video-black-betty-extended-version",
+      "name": "Black Betty - Extended Version",
+      "youtubeUrl": "https://www.youtube.com/watch?v=QyuxxsVvqBg",
+      "startTime": 0,
+      "triggerIntervalId": "i027",
+      "triggerOffset": 114,
+      "endIntervalId": "i031-block-effort-3-rep-1"
+    },
+    {
+      "id": "video-world-s-greatest",
+      "name": "World's Greatest!",
+      "youtubeUrl": "https://www.youtube.com/watch?v=JIcTFWj6T7Q",
+      "startTime": 0,
+      "triggerIntervalId": "i032",
+      "endIntervalId": "i036",
+      "endOffset": 11
+    },
+    {
+      "id": "video-abiku-with-mgk",
+      "name": "ABIKU (with MGK)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tiECLkpL4WI",
+      "startTime": 0,
+      "triggerIntervalId": "i036",
+      "triggerOffset": 11,
+      "endIntervalId": "i037"
+    },
+    {
+      "id": "video-uptown-funk",
+      "name": "Uptown Funk",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0n2itNvI39o",
+      "startTime": 0,
+      "triggerIntervalId": "i038-block-effort-4-rep-1",
+      "endIntervalId": "i041-block-effort-4-rep-1"
+    },
+    {
+      "id": "video-floating",
+      "name": "Floating",
+      "youtubeUrl": "https://www.youtube.com/watch?v=uq77bp2Xvmw",
+      "startTime": 0,
+      "triggerIntervalId": "i042",
+      "endIntervalId": "i042"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "interval",
+      "id": "i006",
+      "name": "Warm-up",
+      "duration": 180,
+      "powerZone": "Z1",
+      "cadence": 80,
+      "notes": "Easy spin"
+    },
+    {
+      "type": "interval",
+      "id": "i007",
+      "name": "Build gradually",
+      "duration": 180,
+      "powerZone": "Z2",
+      "cadence": 85,
+      "notes": "Build gradually"
+    },
+    {
+      "type": "interval",
+      "id": "i008",
+      "name": "Find your working cadence",
+      "duration": 120,
+      "powerZone": "Z3",
+      "cadence": 90,
+      "notes": "Find your working cadence"
+    },
+    {
+      "type": "interval",
+      "id": "i009",
+      "name": "Easy spin",
+      "duration": 60,
+      "powerZone": "Z1",
+      "notes": "Easy spin"
+    },
+    {
+      "type": "interval",
+      "id": "i010",
+      "name": "Primer 1",
+      "duration": 30,
+      "powerZone": "Z4-",
+      "notes": "Build smoothly"
+    },
+    {
+      "type": "interval",
+      "id": "i011",
+      "name": "Easy spin",
+      "duration": 60,
+      "powerZone": "Z1",
+      "notes": "Easy spin"
+    },
+    {
+      "type": "interval",
+      "id": "i012",
+      "name": "Primer 2",
+      "duration": 30,
+      "powerZone": "Z4-",
+      "notes": "Build smoothly"
+    },
+    {
+      "type": "interval",
+      "id": "i013",
+      "name": "Ready for effort 1",
+      "duration": 120,
+      "powerZone": "Z1",
+      "notes": "Ready for effort 1"
+    },
+    {
+      "type": "block",
+      "id": "effort-1",
+      "name": "Norwegian 1",
+      "repetitions": 1,
+      "intervals": [
+        {
+          "id": "i014",
+          "name": "Settle in",
+          "duration": 60,
+          "powerZone": "Z4-",
+          "notes": "98% FTP · Settle in"
+        },
+        {
+          "id": "i015",
+          "name": "Lock onto the rhythm",
+          "duration": 60,
+          "powerZone": "Z4",
+          "notes": "100% FTP · Lock onto the rhythm"
+        },
+        {
+          "id": "i016",
+          "name": "Press a little harder",
+          "duration": 60,
+          "powerZone": "Z4+",
+          "notes": "104% FTP · Press a little harder"
+        },
+        {
+          "id": "i017",
+          "name": "Ease a touch and hold",
+          "duration": 60,
+          "powerZone": "Z4",
+          "notes": "102% FTP · Ease a touch and hold"
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "i018",
+      "name": "Recovery 1",
+      "duration": 120,
+      "powerZone": "Z1",
+      "notes": "Easy spin"
+    },
+    {
+      "type": "interval",
+      "id": "i019",
+      "name": "Smooth spin, light resistance",
+      "duration": 120,
+      "powerZone": "Z2",
+      "cadence": 93,
+      "notes": "Smooth spin, light resistance · 90–95 rpm"
+    },
+    {
+      "type": "interval",
+      "id": "i020",
+      "name": "Easy spin",
+      "duration": 120,
+      "powerZone": "Z1",
+      "notes": "Easy spin"
+    },
+    {
+      "type": "block",
+      "id": "effort-2",
+      "name": "Threshold 2",
+      "repetitions": 1,
+      "intervals": [
+        {
+          "id": "i021",
+          "name": "Settle in",
+          "duration": 60,
+          "powerZone": "Z4-",
+          "notes": "98% FTP · Settle in"
+        },
+        {
+          "id": "i022",
+          "name": "Lock onto the rhythm",
+          "duration": 60,
+          "powerZone": "Z4",
+          "notes": "100% FTP · Lock onto the rhythm"
+        },
+        {
+          "id": "i023",
+          "name": "Press a little harder",
+          "duration": 60,
+          "powerZone": "Z4+",
+          "notes": "104% FTP · Press a little harder"
+        },
+        {
+          "id": "i024",
+          "name": "Ease a touch and hold",
+          "duration": 60,
+          "powerZone": "Z4",
+          "notes": "102% FTP · Ease a touch and hold"
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "i025",
+      "name": "Recovery 2",
+      "duration": 120,
+      "powerZone": "Z1",
+      "notes": "Easy spin"
+    },
+    {
+      "type": "interval",
+      "id": "i026",
+      "name": "Light resistance",
+      "duration": 120,
+      "powerZone": "Z2",
+      "cadence": 98,
+      "notes": "Light resistance · 95–100 rpm"
+    },
+    {
+      "type": "interval",
+      "id": "i027",
+      "name": "Easy spin",
+      "duration": 120,
+      "powerZone": "Z1",
+      "notes": "Easy spin"
+    },
+    {
+      "type": "block",
+      "id": "effort-3",
+      "name": "Threshold 3",
+      "repetitions": 1,
+      "intervals": [
+        {
+          "id": "i028",
+          "name": "Settle in",
+          "duration": 60,
+          "powerZone": "Z4-",
+          "notes": "98% FTP · Settle in"
+        },
+        {
+          "id": "i029",
+          "name": "Lock onto the rhythm",
+          "duration": 60,
+          "powerZone": "Z4",
+          "notes": "100% FTP · Lock onto the rhythm"
+        },
+        {
+          "id": "i030",
+          "name": "Press a little harder",
+          "duration": 60,
+          "powerZone": "Z4+",
+          "notes": "104% FTP · Press a little harder"
+        },
+        {
+          "id": "i031",
+          "name": "Ease a touch and hold",
+          "duration": 60,
+          "powerZone": "Z4",
+          "notes": "102% FTP · Ease a touch and hold"
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "i032",
+      "name": "Recovery 3",
+      "duration": 120,
+      "powerZone": "Z1",
+      "notes": "Easy spin"
+    },
+    {
+      "type": "interval",
+      "id": "i033",
+      "name": "Light resistance",
+      "duration": 30,
+      "powerZone": "Z2",
+      "cadence": 85,
+      "notes": "Light resistance"
+    },
+    {
+      "type": "interval",
+      "id": "i034",
+      "name": "Light resistance",
+      "duration": 30,
+      "powerZone": "Z2",
+      "cadence": 95,
+      "notes": "Light resistance"
+    },
+    {
+      "type": "interval",
+      "id": "i035",
+      "name": "Light resistance",
+      "duration": 30,
+      "powerZone": "Z2",
+      "cadence": 85,
+      "notes": "Light resistance"
+    },
+    {
+      "type": "interval",
+      "id": "i036",
+      "name": "Light resistance",
+      "duration": 30,
+      "powerZone": "Z2",
+      "cadence": 95,
+      "notes": "Light resistance"
+    },
+    {
+      "type": "interval",
+      "id": "i037",
+      "name": "Easy spin",
+      "duration": 120,
+      "powerZone": "Z1",
+      "notes": "Easy spin"
+    },
+    {
+      "type": "block",
+      "id": "effort-4",
+      "name": "Threshold 4",
+      "repetitions": 1,
+      "intervals": [
+        {
+          "id": "i038",
+          "name": "Settle in",
+          "duration": 60,
+          "powerZone": "Z4-",
+          "notes": "98% FTP · Settle in"
+        },
+        {
+          "id": "i039",
+          "name": "Lock onto the rhythm",
+          "duration": 60,
+          "powerZone": "Z4",
+          "notes": "100% FTP · Lock onto the rhythm"
+        },
+        {
+          "id": "i040",
+          "name": "Press a little harder",
+          "duration": 60,
+          "powerZone": "Z4+",
+          "notes": "104% FTP · Press a little harder"
+        },
+        {
+          "id": "i041",
+          "name": "Ease a touch and hold",
+          "duration": 60,
+          "powerZone": "Z4",
+          "notes": "102% FTP · Ease a touch and hold"
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "i042",
+      "name": "Cooldown",
+      "duration": 180,
+      "powerZone": "Z1",
+      "notes": "Ease down"
+    }
+  ],
+  "isSample": false
+}
