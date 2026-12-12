@@ -66,7 +66,7 @@
       "name": "Rattlesnake Bite",
       "youtubeUrl": "https://www.youtube.com/watch?v=DrV7qxctBuk",
       "startTime": 0,
-      "triggerIntervalId": "steady-revs-z3-block-steady-revs-block-rep-1",
+      "triggerIntervalId": "steady-revs-z2-block-steady-revs-block-rep-1",
       "endIntervalId": "steady-revs-z4-block-steady-revs-block-rep-1"
     },
     {
@@ -74,7 +74,7 @@
       "name": "Do Right",
       "youtubeUrl": "https://www.youtube.com/watch?v=4gcD7WSlZqI",
       "startTime": 0,
-      "triggerIntervalId": "steady-revs-z3-block-steady-revs-block-rep-2",
+      "triggerIntervalId": "steady-revs-z2-block-steady-revs-block-rep-2",
       "endIntervalId": "steady-revs-z4-block-steady-revs-block-rep-2"
     },
     {
@@ -82,7 +82,7 @@
       "name": "Black Sheep",
       "youtubeUrl": "https://www.youtube.com/watch?v=5zBUlhcRyWw",
       "startTime": 0,
-      "triggerIntervalId": "steady-revs-z3-block-steady-revs-block-rep-3",
+      "triggerIntervalId": "steady-revs-z2-block-steady-revs-block-rep-3",
       "endIntervalId": "steady-revs-z4-block-steady-revs-block-rep-3"
     },
     {
@@ -90,7 +90,7 @@
       "name": "Lifted",
       "youtubeUrl": "https://www.youtube.com/watch?v=fUZdAsOZYRk",
       "startTime": 0,
-      "triggerIntervalId": "steady-revs-z3-block-steady-revs-block-rep-4",
+      "triggerIntervalId": "steady-revs-z2-block-steady-revs-block-rep-4",
       "endIntervalId": "steady-revs-z4-block-steady-revs-block-rep-4"
     },
     {
@@ -98,7 +98,7 @@
       "name": "Defying Gravity (Musora Session)",
       "youtubeUrl": "https://www.youtube.com/watch?v=_QYRuptS8LE",
       "startTime": 0,
-      "triggerIntervalId": "steady-revs-z3-block-steady-revs-block-rep-5",
+      "triggerIntervalId": "steady-revs-z2-block-steady-revs-block-rep-5",
       "endIntervalId": "steady-revs-z4-block-steady-revs-block-rep-5"
     },
     {
@@ -127,7 +127,7 @@
       "startTime": 0,
       "triggerIntervalId": "long-rev-up-z2-block-long-rev-up-block-rep-1",
       "triggerOffset": 265,
-      "endIntervalId": "long-rev-up-z3-block-long-rev-up-block-rep-1",
+      "endIntervalId": "long-rev-up-z3-low-block-long-rev-up-block-rep-1",
       "endOffset": 132
     },
     {
@@ -135,10 +135,10 @@
       "name": "On A Rocka",
       "youtubeUrl": "https://www.youtube.com/watch?v=Xr1bqp6ewmU",
       "startTime": 0,
-      "triggerIntervalId": "long-rev-up-z3-block-long-rev-up-block-rep-1",
+      "triggerIntervalId": "long-rev-up-z3-low-block-long-rev-up-block-rep-1",
       "triggerOffset": 132,
       "endIntervalId": "long-rev-up-z3-block-long-rev-up-block-rep-1",
-      "endOffset": 283
+      "endOffset": 133
     },
     {
       "id": "video-johnny-b-goode",
@@ -146,9 +146,9 @@
       "youtubeUrl": "https://www.youtube.com/watch?v=r1fblB85Z5Q",
       "startTime": 0,
       "triggerIntervalId": "long-rev-up-z3-block-long-rev-up-block-rep-1",
-      "triggerOffset": 283,
+      "triggerOffset": 133,
       "endIntervalId": "long-rev-up-z4-block-long-rev-up-block-rep-1",
-      "endOffset": 153
+      "endOffset": 3
     },
     {
       "id": "video-give-r",
@@ -156,7 +156,7 @@
       "youtubeUrl": "https://www.youtube.com/watch?v=63XYE51_GDs",
       "startTime": 0,
       "triggerIntervalId": "long-rev-up-z4-block-long-rev-up-block-rep-1",
-      "triggerOffset": 153,
+      "triggerOffset": 3,
       "endIntervalId": "long-rev-up-z4-block-long-rev-up-block-rep-1"
     },
     {
@@ -174,8 +174,8 @@
       "youtubeUrl": "https://www.youtube.com/watch?v=yi5gwMlwFQU",
       "startTime": 0,
       "triggerIntervalId": "interval-32",
-      "endIntervalId": "long-rev-down-z4-block-long-rev-down-block-rep-1",
-      "endOffset": 202,
+      "endIntervalId": "long-rev-down-z4-low-block-long-rev-down-block-rep-1",
+      "endOffset": 52,
       "triggerOffset": 107
     },
     {
@@ -183,8 +183,8 @@
       "name": "Feel Good Inc. (Metal Cover)",
       "youtubeUrl": "https://www.youtube.com/watch?v=yNENVZFHutQ",
       "startTime": 6,
-      "triggerIntervalId": "long-rev-down-z4-block-long-rev-down-block-rep-1",
-      "triggerOffset": 202,
+      "triggerIntervalId": "long-rev-down-z4-low-block-long-rev-down-block-rep-1",
+      "triggerOffset": 52,
       "endIntervalId": "long-rev-down-z3-block-long-rev-down-block-rep-1",
       "endOffset": 136
     },
@@ -195,16 +195,16 @@
       "startTime": 0,
       "triggerIntervalId": "long-rev-down-z3-block-long-rev-down-block-rep-1",
       "triggerOffset": 136,
-      "endIntervalId": "long-rev-down-z3-block-long-rev-down-block-rep-1",
-      "endOffset": 272
+      "endIntervalId": "long-rev-down-z3-low-block-long-rev-down-block-rep-1",
+      "endOffset": 122
     },
     {
       "id": "video-waka-waka-this-time-for-africa",
       "name": "Waka Waka (This Time for Africa)",
       "youtubeUrl": "https://www.youtube.com/watch?v=Ntn1-SocNiY",
       "startTime": 0,
-      "triggerIntervalId": "long-rev-down-z3-block-long-rev-down-block-rep-1",
-      "triggerOffset": 272,
+      "triggerIntervalId": "long-rev-down-z3-low-block-long-rev-down-block-rep-1",
+      "triggerOffset": 122,
       "endIntervalId": "long-rev-down-z2-block-long-rev-down-block-rep-1",
       "endOffset": 164
     },
@@ -232,7 +232,7 @@
       "name": "Sugarhigh",
       "youtubeUrl": "https://www.youtube.com/watch?v=jwIYdlO7yWk",
       "startTime": 0,
-      "triggerIntervalId": "tempo-revs-z3-block-rev-intervals-block-rep-2",
+      "triggerIntervalId": "steady-revs-final-z2-block-rev-intervals-block-rep-2",
       "endIntervalId": "rev-down-1-block-rev-intervals-block-rep-2",
       "endOffset": 18
     },
@@ -250,7 +250,7 @@
       "name": "The Peoples' Champ",
       "youtubeUrl": "https://www.youtube.com/watch?v=K8zSHDl9pqI",
       "startTime": 0,
-      "triggerIntervalId": "tempo-revs-z3-block-rev-intervals-block-rep-4",
+      "triggerIntervalId": "steady-revs-final-z2-block-rev-intervals-block-rep-4",
       "endIntervalId": "rev-up-2-block-rev-intervals-block-rep-4"
     },
     {
@@ -321,7 +321,7 @@
       "id": "interval-6",
       "name": "Build",
       "duration": 60,
-      "powerZone": "Z4"
+      "powerZone": "Z4-"
     },
     {
       "type": "interval",
@@ -344,7 +344,7 @@
       "id": "interval-9",
       "name": "Build -CAD",
       "duration": 60,
-      "powerZone": "Z4",
+      "powerZone": "Z4-",
       "cadence": 75
     },
     {
@@ -368,7 +368,7 @@
       "id": "interval-12",
       "name": "Build +CAD",
       "duration": 60,
-      "powerZone": "Z4",
+      "powerZone": "Z4-",
       "cadence": 105
     },
     {
@@ -413,9 +413,15 @@
       "repetitions": 5,
       "intervals": [
         {
+          "id": "steady-revs-z2",
+          "name": "Steady Revs",
+          "duration": 60,
+          "powerZone": "Z2"
+        },
+        {
           "id": "steady-revs-z3",
           "name": "Steady Revs",
-          "duration": 120,
+          "duration": 60,
           "powerZone": "Z3"
         },
         {
@@ -446,15 +452,27 @@
           "powerZone": "Z2"
         },
         {
+          "id": "long-rev-up-z3-low",
+          "name": "Long rev up",
+          "duration": 150,
+          "powerZone": "Z3-"
+        },
+        {
           "id": "long-rev-up-z3",
           "name": "Long rev up",
-          "duration": 300,
+          "duration": 150,
           "powerZone": "Z3"
+        },
+        {
+          "id": "long-rev-up-z4-low",
+          "name": "Long rev up",
+          "duration": 150,
+          "powerZone": "Z4-"
         },
         {
           "id": "long-rev-up-z4",
           "name": "Long rev up",
-          "duration": 300,
+          "duration": 150,
           "powerZone": "Z4"
         }
       ]
@@ -475,14 +493,26 @@
         {
           "id": "long-rev-down-z4",
           "name": "Long rev down",
-          "duration": 300,
+          "duration": 150,
           "powerZone": "Z4"
+        },
+        {
+          "id": "long-rev-down-z4-low",
+          "name": "Long rev down",
+          "duration": 150,
+          "powerZone": "Z4-"
         },
         {
           "id": "long-rev-down-z3",
           "name": "Long rev down",
-          "duration": 300,
+          "duration": 150,
           "powerZone": "Z3"
+        },
+        {
+          "id": "long-rev-down-z3-low",
+          "name": "Long rev down",
+          "duration": 150,
+          "powerZone": "Z3-"
         },
         {
           "id": "long-rev-down-z2",
@@ -506,10 +536,10 @@
       "repetitions": 5,
       "intervals": [
         {
-          "id": "tempo-revs-z3",
-          "name": "Tempo",
+          "id": "steady-revs-final-z2",
+          "name": "Endurance",
           "duration": 60,
-          "powerZone": "Z3",
+          "powerZone": "Z2",
           "cadence": 90
         },
         {
@@ -517,7 +547,7 @@
           "name": "Rev up",
           "duration": 30,
           "powerZoneRange": {
-            "start": "Z3",
+            "start": "Z2",
             "end": "Z5"
           }
         },
@@ -534,7 +564,7 @@
           "duration": 30,
           "powerZoneRange": {
             "start": "Z5",
-            "end": "Z3"
+            "end": "Z2"
           }
         }
       ]
