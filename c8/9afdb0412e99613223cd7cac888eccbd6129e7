@@ -1,0 +1,19 @@
+workouts/90min/return-of-the-stinger-90.json
+  s_cf73bed2356aa7::t_2d903669ecb9ef 6-340
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c89afdb0412e99613223cd7cac888eccbd6129e7",
+  "prompts": {},
+  "sessions": {
+    "s_cf73bed2356aa7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a266b1-c153-77c1-9d46-c6f0489a0647",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Adam Karl <akarl16@gmail.com>"
+    }
+  }
+}
