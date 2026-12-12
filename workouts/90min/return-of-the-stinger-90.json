@@ -3,6 +3,341 @@
   "name": "Return of The Stinger",
   "description": "90-minute high-intensity workout featuring progressive ramps, single leg drills, cadence skills, decreasing time trials (5-4-3-2 min), killer minutes intervals, and surprise sprints",
   "totalDuration": 5400,
+  "videos": [
+    {
+      "id": "video-day-by-day",
+      "name": "Day By Day",
+      "youtubeUrl": "https://www.youtube.com/watch?v=xOGdh9n7HTI",
+      "startTime": 0,
+      "triggerIntervalId": "easy-spin",
+      "endIntervalId": "easy-spin",
+      "endOffset": 195
+    },
+    {
+      "id": "video-peanut-butter-jelly",
+      "name": "Peanut Butter Jelly",
+      "youtubeUrl": "https://www.youtube.com/watch?v=4jBDnYE1WjI",
+      "startTime": 22,
+      "triggerIntervalId": "easy-spin",
+      "triggerOffset": 195,
+      "endIntervalId": "ramp-1-z3-block-ramp-1-rep-1",
+      "endOffset": 28
+    },
+    {
+      "id": "video-make-it-right",
+      "name": "Make It Right",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7q59anndVk4",
+      "startTime": 0,
+      "triggerIntervalId": "ramp-1-z3-block-ramp-1-rep-1",
+      "triggerOffset": 28,
+      "endIntervalId": "ramp-2-z1-recover-block-ramp-2-rep-1",
+      "endOffset": 9
+    },
+    {
+      "id": "video-i-wanna-be-in-the-cavalry",
+      "name": "I Wanna Be in the Cavalry",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dJ-vSB3QDZw",
+      "startTime": 0,
+      "triggerIntervalId": "ramp-2-z1-recover-block-ramp-2-rep-1",
+      "triggerOffset": 9,
+      "endIntervalId": "ramp-4-z5-block-ramp-4-rep-1",
+      "endOffset": 27
+    },
+    {
+      "id": "video-i-m-the-santa-claoz",
+      "name": "I'm the Santa Claoz",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Y-NBKRFKOEI",
+      "startTime": 0,
+      "triggerIntervalId": "ramp-4-z5-block-ramp-4-rep-1",
+      "triggerOffset": 27,
+      "endIntervalId": "recover-1",
+      "endOffset": 119
+    },
+    {
+      "id": "video-flavour",
+      "name": "Flavour",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tNxQzxIxCGE",
+      "startTime": 0,
+      "triggerIntervalId": "recover-1",
+      "triggerOffset": 119,
+      "endIntervalId": "single-leg-both-1-block-single-leg-rep-2",
+      "endOffset": 19
+    },
+    {
+      "id": "video-get-up-and-move",
+      "name": "Get Up And Move",
+      "youtubeUrl": "https://www.youtube.com/watch?v=M1F0lBnsnkE",
+      "startTime": 0,
+      "triggerIntervalId": "single-leg-both-1-block-single-leg-rep-2",
+      "triggerOffset": 19,
+      "endIntervalId": "single-leg-right-block-single-leg-rep-3",
+      "endOffset": 22
+    },
+    {
+      "id": "video-new-friends",
+      "name": "New Friends",
+      "youtubeUrl": "https://www.youtube.com/watch?v=9WHoNUgxvRc",
+      "startTime": 0,
+      "triggerIntervalId": "single-leg-right-block-single-leg-rep-3",
+      "triggerOffset": 22,
+      "endIntervalId": "single-leg-recover",
+      "endOffset": 54
+    },
+    {
+      "id": "video-mr-melodramatic",
+      "name": "Mr. Melodramatic",
+      "youtubeUrl": "https://www.youtube.com/watch?v=f-5fExM8rh0",
+      "startTime": 0,
+      "triggerIntervalId": "single-leg-recover",
+      "triggerOffset": 54,
+      "endIntervalId": "cadence-rest-block-cadence-skills-rep-3",
+      "endOffset": 9
+    },
+    {
+      "id": "video-no-one-wants-to-be-bill-cosby-anymore",
+      "name": "No One Wants To Be Bill Cosby Anymore",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pEgBv7rh8yE",
+      "startTime": 0,
+      "triggerIntervalId": "cadence-rest-block-cadence-skills-rep-3",
+      "triggerOffset": 9,
+      "endIntervalId": "cadence-standing-block-cadence-skills-rep-6",
+      "endOffset": 3
+    },
+    {
+      "id": "video-my-kind-of-present",
+      "name": "My Kind Of Present",
+      "youtubeUrl": "https://www.youtube.com/watch?v=kBXG5IpKdds",
+      "startTime": 0,
+      "triggerIntervalId": "cadence-standing-block-cadence-skills-rep-6",
+      "triggerOffset": 3,
+      "endIntervalId": "recover-2",
+      "endOffset": 114
+    },
+    {
+      "id": "video-just-like-paradise-nothin-but-a-good-time",
+      "name": "Just Like Paradise / Nothin' But A Good Time",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tq8259HGGoo",
+      "startTime": 47,
+      "triggerIntervalId": "recover-2",
+      "triggerOffset": 114,
+      "endIntervalId": "tt-1"
+    },
+    {
+      "id": "video-better-off-with-you",
+      "name": "Better Off (With You)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Ollt6L3Rzqk",
+      "startTime": 0,
+      "triggerIntervalId": "recover-3",
+      "endIntervalId": "recover-3",
+      "endOffset": 117
+    },
+    {
+      "id": "video-thunderstruck-lightning",
+      "name": "Thunderstruck - Lightning",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tq1mxZZIuIY",
+      "startTime": 0,
+      "triggerIntervalId": "recover-3",
+      "triggerOffset": 117,
+      "endIntervalId": "killer-on-block-killer-minutes-1-rep-1",
+      "endOffset": 37
+    },
+    {
+      "id": "video-thunderstruck",
+      "name": "Thunderstruck",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tTShz7ZJkJQ",
+      "startTime": 0,
+      "triggerIntervalId": "killer-on-block-killer-minutes-1-rep-1",
+      "triggerOffset": 37,
+      "endIntervalId": "killer-off-block-killer-minutes-1-rep-3",
+      "endOffset": 5
+    },
+    {
+      "id": "video-hot-water",
+      "name": "Hot Water",
+      "youtubeUrl": "https://www.youtube.com/watch?v=9bex3SUKpf0",
+      "startTime": 0,
+      "triggerIntervalId": "killer-off-block-killer-minutes-1-rep-3",
+      "triggerOffset": 5,
+      "endIntervalId": "recover-4",
+      "endOffset": 50
+    },
+    {
+      "id": "video-knock-knock",
+      "name": "Knock Knock",
+      "youtubeUrl": "https://www.youtube.com/watch?v=XvR2ry6Fst4",
+      "startTime": 0,
+      "triggerIntervalId": "recover-4",
+      "triggerOffset": 50,
+      "endIntervalId": "recover-5",
+      "endOffset": 5
+    },
+    {
+      "id": "video-bad-high",
+      "name": "Bad High",
+      "youtubeUrl": "https://www.youtube.com/watch?v=kEJAmMjFf-U",
+      "startTime": 76,
+      "triggerIntervalId": "recover-5",
+      "triggerOffset": 5,
+      "endIntervalId": "recover-5"
+    },
+    {
+      "id": "video-how-it-s-done-rock-version",
+      "name": "How It's Done - Rock Version",
+      "youtubeUrl": "https://www.youtube.com/watch?v=QGsevnbItdU",
+      "startTime": 0,
+      "triggerIntervalId": "killer-on-block-killer-minutes-2-rep-1",
+      "endIntervalId": "killer-on-block-killer-minutes-2-rep-2",
+      "endOffset": 58
+    },
+    {
+      "id": "video-where-is-my-husband-remix",
+      "name": "WHERE IS MY HUSBAND! - Remix",
+      "youtubeUrl": "https://www.youtube.com/watch?v=oNuX_0jbPKk",
+      "startTime": 0,
+      "triggerIntervalId": "killer-on-block-killer-minutes-2-rep-2",
+      "triggerOffset": 58,
+      "endIntervalId": "killer-off-block-killer-minutes-2-rep-3",
+      "endOffset": 22
+    },
+    {
+      "id": "video-let-s-get-ready-to-rumble",
+      "name": "Let's Get Ready to Rumble",
+      "youtubeUrl": "https://www.youtube.com/watch?v=B_9FyTiq3SA",
+      "startTime": 0,
+      "triggerIntervalId": "killer-off-block-killer-minutes-2-rep-3",
+      "triggerOffset": 22,
+      "endIntervalId": "recover-6",
+      "endOffset": 55
+    },
+    {
+      "id": "video-sweet-child-o-mine-inspired-by-the-thor-love-and-thunder-trailer-epic-version",
+      "name": "Sweet Child O' Mine (Inspired By The 'Thor: Love And Thunder' Trailer) - Epic Version",
+      "youtubeUrl": "https://www.youtube.com/watch?v=s9DRlZ6nMvI",
+      "startTime": 0,
+      "triggerIntervalId": "recover-6",
+      "triggerOffset": 55,
+      "endIntervalId": "recover-7",
+      "endOffset": 13
+    },
+    {
+      "id": "video-feels-like-christmas",
+      "name": "Feels Like Christmas",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Fqh2He7SMYo",
+      "startTime": 0,
+      "triggerIntervalId": "recover-7",
+      "triggerOffset": 13,
+      "endIntervalId": "recover-7",
+      "endOffset": 115
+    },
+    {
+      "id": "video-kidnap-the-sandy-claws",
+      "name": "Kidnap the Sandy Claws",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Od4A08lQku0",
+      "startTime": 18,
+      "triggerIntervalId": "recover-7",
+      "triggerOffset": 115,
+      "endIntervalId": "killer-off-block-killer-minutes-3-rep-2",
+      "endOffset": 22
+    },
+    {
+      "id": "video-had-me-at-hello",
+      "name": "Had Me At Hello",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Bw1gslPGXRw",
+      "startTime": 0,
+      "triggerIntervalId": "killer-off-block-killer-minutes-3-rep-2",
+      "triggerOffset": 22,
+      "endIntervalId": "recover-8"
+    },
+    {
+      "id": "video-frosty-s-rebellion",
+      "name": "Frosty's Rebellion",
+      "youtubeUrl": "https://www.youtube.com/watch?v=9-Qn-e0LoMI",
+      "startTime": 0,
+      "triggerIntervalId": "tt-4",
+      "endIntervalId": "recover-9",
+      "endOffset": 6
+    },
+    {
+      "id": "video-good-guys",
+      "name": "Good Guys",
+      "youtubeUrl": "https://www.youtube.com/watch?v=rm_Op9xBbRc",
+      "startTime": 0,
+      "triggerIntervalId": "recover-9",
+      "triggerOffset": 6,
+      "endIntervalId": "recover-9",
+      "endOffset": 118
+    },
+    {
+      "id": "video-stayin-alive",
+      "name": "Stayin' Alive",
+      "youtubeUrl": "https://www.youtube.com/watch?v=JvuCvGUpFpA",
+      "startTime": 0,
+      "triggerIntervalId": "recover-9",
+      "triggerOffset": 118,
+      "endIntervalId": "killer-off-block-killer-minutes-4-rep-2",
+      "endOffset": 18
+    },
+    {
+      "id": "video-hey-hey-holiday",
+      "name": "Hey Hey Holiday",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Br9spSVO9Kw",
+      "startTime": 0,
+      "triggerIntervalId": "killer-off-block-killer-minutes-4-rep-2",
+      "triggerOffset": 18,
+      "endIntervalId": "surprise-sprints",
+      "endOffset": 3
+    },
+    {
+      "id": "video-i-write-sins-not-tragedies",
+      "name": "I Write Sins Not Tragedies",
+      "youtubeUrl": "https://www.youtube.com/watch?v=FPZYsKqVtSw",
+      "startTime": 0,
+      "triggerIntervalId": "surprise-sprints",
+      "triggerOffset": 3,
+      "endIntervalId": "surprise-sprints",
+      "endOffset": 174
+    },
+    {
+      "id": "video-danza-kuduro-remix",
+      "name": "Danza Kuduro Remix",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Vf-WdBjPmnw",
+      "startTime": 0,
+      "triggerIntervalId": "surprise-sprints",
+      "triggerOffset": 174,
+      "endIntervalId": "gradual-descent-z2",
+      "endOffset": 4,
+      "audioSource": "video"
+    },
+    {
+      "id": "video-cruise",
+      "name": "CRUISE",
+      "youtubeUrl": "https://www.youtube.com/watch?v=DVcLYyRH5uQ",
+      "startTime": 0,
+      "triggerIntervalId": "gradual-descent-z2",
+      "triggerOffset": 4,
+      "endIntervalId": "gradual-descent-z2",
+      "endOffset": 160
+    },
+    {
+      "id": "video-right-where-you-belong",
+      "name": "Right Where You Belong",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8wCn1eVFfxA",
+      "startTime": 0,
+      "triggerIntervalId": "gradual-descent-z2",
+      "triggerOffset": 160,
+      "endIntervalId": "spindown"
+    }
+  ],
+  "spotifyCues": [
+    {
+      "id": "cue-cruise",
+      "name": "CRUISE",
+      "trackUri": "spotify:track:5XyOJDn7rlscDFmiFJyav8",
+      "positionMs": 0,
+      "triggerIntervalId": "gradual-descent-z2",
+      "triggerOffset": 4
+    }
+  ],
   "sequence": [
     {
       "type": "interval",
