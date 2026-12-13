@@ -1,0 +1,19 @@
+workouts/60min/tempo-ing-we-go-60.json
+  s_ae03480401d99e::t_909223cf3693fe 7-168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bda4c46f730a0a3116b04e6a9625baba6a753a27",
+  "prompts": {},
+  "sessions": {
+    "s_ae03480401d99e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f5f-375a-7e93-83dc-4c1eef74bc17",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Adam Karl <akarl16@gmail.com>"
+    }
+  }
+}
