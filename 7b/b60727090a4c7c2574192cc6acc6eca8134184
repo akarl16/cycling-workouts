@@ -1,0 +1,19 @@
+workouts/90min/mostly-nice-but-a-little-naughty-90.json
+  s_1d89f1c4c8a59e::t_4ad91c2626b0e7 7-304
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7bb60727090a4c7c2574192cc6acc6eca8134184",
+  "prompts": {},
+  "sessions": {
+    "s_1d89f1c4c8a59e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f68-2c4a-74d3-b901-e8c3cb5543de",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Adam Karl <akarl16@gmail.com>"
+    }
+  }
+}
