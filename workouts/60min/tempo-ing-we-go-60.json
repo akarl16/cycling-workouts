@@ -4,6 +4,168 @@
   "description": "60-minute festive tempo workout with multiple Z3 holds and threshold efforts",
   "totalDuration": 3630,
   "theme": "christmas",
+  "videos": [
+    {
+      "id": "video-snow-in-california",
+      "name": "Snow In California",
+      "youtubeUrl": "https://www.youtube.com/watch?v=34GhTkuwRx8",
+      "startTime": 0,
+      "triggerIntervalId": "twinkly-build-z1",
+      "endIntervalId": "twinkly-build-z1",
+      "endOffset": 231
+    },
+    {
+      "id": "video-lucky-stars",
+      "name": "Lucky Stars",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6-Y0hZ6hDlo",
+      "startTime": 0,
+      "triggerIntervalId": "twinkly-build-z1",
+      "triggerOffset": 231,
+      "endIntervalId": "twinkly-build-z2"
+    },
+    {
+      "id": "video-party-song",
+      "name": "Party Song",
+      "youtubeUrl": "https://www.youtube.com/watch?v=iP1Hhx8xUAI",
+      "startTime": 0,
+      "triggerIntervalId": "twinkly-build-z3",
+      "endIntervalId": "primer-easy-block-mistle-twinkled-primers-rep-1"
+    },
+    {
+      "id": "video-mr-moondial",
+      "name": "MR. MOONDIAL",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-ZcNkX1ax80",
+      "startTime": 0,
+      "triggerIntervalId": "primer-hard-block-mistle-twinkled-primers-rep-1",
+      "endIntervalId": "primer-hard-block-mistle-twinkled-primers-rep-3"
+    },
+    {
+      "id": "video-that-girl",
+      "name": "That Girl",
+      "youtubeUrl": "https://www.youtube.com/watch?v=uPKlNGRoM7U",
+      "startTime": 0,
+      "triggerIntervalId": "primer-easy-block-mistle-twinkled-primers-rep-4",
+      "endIntervalId": "reindeer-covery",
+      "endOffset": 9
+    },
+    {
+      "id": "video-brain-dead",
+      "name": "BRAIN DEAD",
+      "youtubeUrl": "https://www.youtube.com/watch?v=hF6jmlHkuR8",
+      "startTime": 0,
+      "triggerIntervalId": "reindeer-covery",
+      "triggerOffset": 9,
+      "endIntervalId": "reindeer-covery"
+    },
+    {
+      "id": "video-dopamine",
+      "name": "Dopamine",
+      "youtubeUrl": "https://www.youtube.com/watch?v=92owvS45gNc",
+      "startTime": 0,
+      "triggerIntervalId": "jingle-jangly-tempo",
+      "endIntervalId": "star-covery",
+      "endOffset": 5
+    },
+    {
+      "id": "video-holiday-party",
+      "name": "Holiday Party",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1Swin3A-sU0",
+      "startTime": 0,
+      "triggerIntervalId": "star-covery",
+      "triggerOffset": 5,
+      "endIntervalId": "star-covery"
+    },
+    {
+      "id": "video-cult-of-personality-remastered-2023",
+      "name": "Cult of Personality - Remastered 2023",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7xxgRUyzgs0",
+      "startTime": 0,
+      "triggerIntervalId": "sparkle-z4-block-sparkle-spirited-threshold-rep-1",
+      "endIntervalId": "sparkle-z2-block-sparkle-spirited-threshold-rep-5",
+      "endOffset": 16
+    },
+    {
+      "id": "video-drama",
+      "name": "Drama",
+      "youtubeUrl": "https://www.youtube.com/watch?v=XuWULCvzZD4",
+      "startTime": 0,
+      "triggerIntervalId": "sparkle-z2-block-sparkle-spirited-threshold-rep-5",
+      "triggerOffset": 16,
+      "endIntervalId": "jolly-covery"
+    },
+    {
+      "id": "video-stronger",
+      "name": "Stronger",
+      "youtubeUrl": "https://www.youtube.com/watch?v=PsO6ZnUZI0g",
+      "startTime": 0,
+      "triggerIntervalId": "elf-tastic-tempo",
+      "endIntervalId": "elf-tastic-tempo"
+    },
+    {
+      "id": "video-ace-of-aces",
+      "name": "Ace of Aces",
+      "youtubeUrl": "https://www.youtube.com/watch?v=72_zXigcOrA",
+      "startTime": 0,
+      "triggerIntervalId": "frost-covery",
+      "endIntervalId": "frost-covery"
+    },
+    {
+      "id": "video-smells-like-teen-spirit-d-o-n-s-remix",
+      "name": "Smells Like Teen Spirit - D.O.N.S. Remix",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pDNOgV2p5T4",
+      "startTime": 0,
+      "triggerIntervalId": "tinsel-z4-block-tinsel-tastic-threshold-rep-1",
+      "endIntervalId": "tinsel-z4-block-tinsel-tastic-threshold-rep-5",
+      "endOffset": 18
+    },
+    {
+      "id": "video-the-elf-song",
+      "name": "The Elf Song",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-rO1hVc8RVE",
+      "startTime": 0,
+      "triggerIntervalId": "tinsel-z4-block-tinsel-tastic-threshold-rep-5",
+      "triggerOffset": 18,
+      "endIntervalId": "candy-covery",
+      "endOffset": 116
+    },
+    {
+      "id": "video-electric-worry",
+      "name": "Electric Worry",
+      "youtubeUrl": "https://www.youtube.com/watch?v=s4ABpbxIPFI",
+      "startTime": 0,
+      "triggerIntervalId": "candy-covery",
+      "triggerOffset": 116,
+      "endIntervalId": "ho-ho-hilarious-tempo"
+    },
+    {
+      "id": "video-fymb-free-your-mind-baby",
+      "name": "FYMB (Free Your Mind Baby)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ZXjOGwwqYXw",
+      "startTime": 0,
+      "triggerIntervalId": "jingle-covery",
+      "endIntervalId": "festive-finish-1",
+      "endOffset": 6
+    },
+    {
+      "id": "video-paradise-city",
+      "name": "Paradise City",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Rbm6GXllBiw",
+      "startTime": 0,
+      "triggerIntervalId": "festive-finish-1",
+      "triggerOffset": 6,
+      "endIntervalId": "stocking-spindown",
+      "endOffset": 12
+    },
+    {
+      "id": "video-christmachanukwanzaramadanamasmukkarborday",
+      "name": "Christmachanukwanzaramadanamasmukkarborday",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Ncvibgy5BB8",
+      "startTime": 0,
+      "triggerIntervalId": "stocking-spindown",
+      "triggerOffset": 12,
+      "endIntervalId": "stocking-spindown"
+    }
+  ],
   "sequence": [
     {
       "type": "interval",
