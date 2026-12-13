@@ -4,6 +4,304 @@
   "description": "90-minute Christmas-themed workout with pyramids, alternating cadence intervals, and tempo work",
   "totalDuration": 5400,
   "theme": "christmas",
+  "videos": [
+    {
+      "id": "video-holiday-spirit",
+      "name": "Holiday Spirit",
+      "youtubeUrl": "https://www.youtube.com/watch?v=xBQ9iURdvWY",
+      "startTime": 0,
+      "triggerIntervalId": "easy-build-z1",
+      "endIntervalId": "easy-build-z1",
+      "endOffset": 159
+    },
+    {
+      "id": "video-bells-bows-gifts-trees",
+      "name": "Bells, Bows, Gifts, Trees",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Cjl_D5qCPXA",
+      "startTime": 0,
+      "triggerIntervalId": "easy-build-z1",
+      "triggerOffset": 159,
+      "endIntervalId": "easy-build-z2",
+      "endOffset": 70
+    },
+    {
+      "id": "video-carol-of-the-pipes",
+      "name": "Carol of the Pipes",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fs_-6dKB9Ro",
+      "startTime": 0,
+      "triggerIntervalId": "easy-build-z2",
+      "triggerOffset": 70,
+      "endIntervalId": "easy-build-z3",
+      "endOffset": 55
+    },
+    {
+      "id": "video-just-playin",
+      "name": "Just Playin'",
+      "youtubeUrl": "https://www.youtube.com/watch?v=jdxi4l3UiNo",
+      "startTime": 0,
+      "triggerIntervalId": "easy-build-z3",
+      "triggerOffset": 55,
+      "endIntervalId": "slow-cadence-block-slow-fast-cadence-block-rep-2",
+      "endOffset": 23
+    },
+    {
+      "id": "video-going-to-the-party-extended-mix",
+      "name": "Going to the Party - Extended Mix",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fAEBNEscL0c",
+      "startTime": 0,
+      "triggerIntervalId": "slow-cadence-block-slow-fast-cadence-block-rep-2",
+      "triggerOffset": 23,
+      "endIntervalId": "recover-1",
+      "endOffset": 8
+    },
+    {
+      "id": "video-jingle-jangle",
+      "name": "Jingle Jangle",
+      "youtubeUrl": "https://www.youtube.com/watch?v=aOjgZavjXkU",
+      "startTime": 0,
+      "triggerIntervalId": "recover-1",
+      "triggerOffset": 8,
+      "endIntervalId": "pyramid-z2-block-short-pyramids-rep-1",
+      "endOffset": 9
+    },
+    {
+      "id": "video-the-wreckoning",
+      "name": "The Wreckoning",
+      "youtubeUrl": "https://www.youtube.com/watch?v=V_GuIDnZPHs",
+      "startTime": 0,
+      "triggerIntervalId": "pyramid-z2-block-short-pyramids-rep-1",
+      "triggerOffset": 9,
+      "endIntervalId": "pyramid-z3-block-short-pyramids-rep-1",
+      "endOffset": 68
+    },
+    {
+      "id": "video-forget-me-too",
+      "name": "forget me too",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0tn6nWYNK3Q",
+      "startTime": 0,
+      "triggerIntervalId": "pyramid-z3-block-short-pyramids-rep-1",
+      "triggerOffset": 68,
+      "endIntervalId": "pyramid-z3-down-block-short-pyramids-rep-1",
+      "endOffset": 50
+    },
+    {
+      "id": "video-seven-nation-army",
+      "name": "SEVEN NATiON ARMY",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0J2QdDbelmY",
+      "startTime": 0,
+      "triggerIntervalId": "pyramid-z3-down-block-short-pyramids-rep-1",
+      "triggerOffset": 50,
+      "endIntervalId": "pyramid-z2-down-block-short-pyramids-rep-1"
+    },
+    {
+      "id": "video-feliz-navidad",
+      "name": "Feliz Navidad",
+      "youtubeUrl": "https://www.youtube.com/watch?v=BcVUMLWq3Go",
+      "startTime": 180,
+      "triggerIntervalId": "pyramid-recover-block-short-pyramids-rep-1",
+      "endIntervalId": "pyramid-z3-block-short-pyramids-rep-2",
+      "endOffset": 18
+    },
+    {
+      "id": "video-stay-the-night",
+      "name": "Stay the Night",
+      "youtubeUrl": "https://www.youtube.com/watch?v=BB-wglfM6wU",
+      "startTime": 0,
+      "triggerIntervalId": "pyramid-z3-block-short-pyramids-rep-2",
+      "triggerOffset": 18,
+      "endIntervalId": "pyramid-z4-block-short-pyramids-rep-2"
+    },
+    {
+      "id": "video-enter-sandman",
+      "name": "Enter Sandman",
+      "youtubeUrl": "https://www.youtube.com/watch?v=MI8q_bJe4iE",
+      "startTime": 0,
+      "triggerIntervalId": "pyramid-z3-down-block-short-pyramids-rep-2",
+      "endIntervalId": "pyramid-z2-down-block-short-pyramids-rep-2",
+      "endOffset": 111
+    },
+    {
+      "id": "video-my-kinda-holiday",
+      "name": "My Kinda Holiday",
+      "youtubeUrl": "https://www.youtube.com/watch?v=JeLB_NYjIHU",
+      "startTime": 660,
+      "triggerIntervalId": "pyramid-z2-down-block-short-pyramids-rep-2",
+      "triggerOffset": 111,
+      "endIntervalId": "pyramid-z3-block-short-pyramids-rep-3",
+      "endOffset": 10
+    },
+    {
+      "id": "video-jingle-bells",
+      "name": "Jingle Bells",
+      "youtubeUrl": "https://www.youtube.com/watch?v=jyY2YJtP02g",
+      "startTime": 0,
+      "triggerIntervalId": "pyramid-z3-block-short-pyramids-rep-3",
+      "triggerOffset": 10,
+      "endIntervalId": "pyramid-z4-block-short-pyramids-rep-3",
+      "endOffset": 55
+    },
+    {
+      "id": "video-jane",
+      "name": "Jane",
+      "youtubeUrl": "https://www.youtube.com/watch?v=l8kIhkU0LJ8",
+      "startTime": 0,
+      "triggerIntervalId": "pyramid-z4-block-short-pyramids-rep-3",
+      "triggerOffset": 55,
+      "endIntervalId": "pyramid-z2-down-block-short-pyramids-rep-3"
+    },
+    {
+      "id": "video-wrap-me-up",
+      "name": "Wrap Me Up",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tjAm_B0s0vY",
+      "startTime": 0,
+      "triggerIntervalId": "pyramid-recover-block-short-pyramids-rep-3",
+      "endIntervalId": "slow-z3-block-fast-slow-alternating-rep-1",
+      "endOffset": 15
+    },
+    {
+      "id": "video-fairytale-of-new-york",
+      "name": "Fairytale of New York",
+      "youtubeUrl": "https://www.youtube.com/watch?v=j9jbdgZidu8",
+      "startTime": 0,
+      "triggerIntervalId": "slow-z3-block-fast-slow-alternating-rep-1",
+      "triggerOffset": 15,
+      "endIntervalId": "fast-z3-block-fast-slow-alternating-rep-2"
+    },
+    {
+      "id": "video-ice-ice-baby-holiday-remix",
+      "name": "Ice Ice Baby - Holiday Remix",
+      "youtubeUrl": "https://www.youtube.com/watch?v=rog8ou-ZepE",
+      "startTime": 0,
+      "triggerIntervalId": "recover-5",
+      "endIntervalId": "recover-5",
+      "endOffset": 73
+    },
+    {
+      "id": "video-shake-up-christmas-xmas-anthem",
+      "name": "Shake Up Christmas - Xmas Anthem",
+      "youtubeUrl": "https://www.youtube.com/watch?v=J-8VCL4uSUc",
+      "startTime": 0,
+      "triggerIntervalId": "recover-5",
+      "triggerOffset": 73,
+      "endIntervalId": "long-pyramid-z3-block-long-pyramids-rep-1",
+      "endOffset": 85
+    },
+    {
+      "id": "video-jingle-bones",
+      "name": "Jingle Bones",
+      "youtubeUrl": "https://www.youtube.com/watch?v=nm-bgSRUBuw",
+      "startTime": 0,
+      "triggerIntervalId": "long-pyramid-z3-block-long-pyramids-rep-1",
+      "triggerOffset": 85,
+      "endIntervalId": "long-pyramid-z3-down-block-long-pyramids-rep-1",
+      "endOffset": 38
+    },
+    {
+      "id": "video-veneno",
+      "name": "Veneno",
+      "youtubeUrl": "https://www.youtube.com/watch?v=notKGLbNYFM",
+      "startTime": 0,
+      "triggerIntervalId": "long-pyramid-z3-down-block-long-pyramids-rep-1",
+      "triggerOffset": 38,
+      "endIntervalId": "long-pyramid-z2-down-block-long-pyramids-rep-1",
+      "endOffset": 82
+    },
+    {
+      "id": "video-living-my-best-life",
+      "name": "Living My Best Life",
+      "youtubeUrl": "https://www.youtube.com/watch?v=UBSLyaq5dQE",
+      "startTime": 0,
+      "triggerIntervalId": "long-pyramid-z2-down-block-long-pyramids-rep-1",
+      "triggerOffset": 82,
+      "endIntervalId": "long-pyramid-z2-block-long-pyramids-rep-2"
+    },
+    {
+      "id": "video-tonight",
+      "name": "Tonight",
+      "youtubeUrl": "https://www.youtube.com/watch?v=IUvvGf8T7wM",
+      "startTime": 0,
+      "triggerIntervalId": "long-pyramid-z3-block-long-pyramids-rep-2",
+      "endIntervalId": "long-pyramid-z4-down-block-long-pyramids-rep-2",
+      "endOffset": 24
+    },
+    {
+      "id": "video-better-behave",
+      "name": "Better Behave",
+      "youtubeUrl": "https://www.youtube.com/watch?v=XC1hUgP4wgY",
+      "startTime": 0,
+      "triggerIntervalId": "long-pyramid-z4-down-block-long-pyramids-rep-2",
+      "triggerOffset": 24,
+      "endIntervalId": "pyramid-recover-block-long-pyramids-rep-2",
+      "endOffset": 31
+    },
+    {
+      "id": "video-hey-hey-holiday",
+      "name": "Hey Hey Holiday",
+      "youtubeUrl": "https://www.youtube.com/watch?v=wmAyS5bNwWc",
+      "startTime": 0,
+      "triggerIntervalId": "pyramid-recover-block-long-pyramids-rep-2",
+      "triggerOffset": 31,
+      "endIntervalId": "long-pyramid-z2-block-long-pyramids-rep-3",
+      "endOffset": 76
+    },
+    {
+      "id": "video-merry-christmas-everyone",
+      "name": "Merry Christmas Everyone",
+      "youtubeUrl": "https://www.youtube.com/watch?v=urCpPxMpAJ0",
+      "startTime": 0,
+      "triggerIntervalId": "long-pyramid-z2-block-long-pyramids-rep-3",
+      "triggerOffset": 76,
+      "endIntervalId": "long-pyramid-z4-down-block-long-pyramids-rep-3",
+      "endOffset": 9
+    },
+    {
+      "id": "video-step-into-christmas-remastered-1995",
+      "name": "Step Into Christmas - Remastered 1995",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dVptrkqoUDc",
+      "startTime": 0,
+      "triggerIntervalId": "long-pyramid-z4-down-block-long-pyramids-rep-3",
+      "triggerOffset": 9,
+      "endIntervalId": "pyramid-recover-block-long-pyramids-rep-3"
+    },
+    {
+      "id": "video-byob",
+      "name": "BYOB",
+      "youtubeUrl": "https://www.youtube.com/watch?v=A0izJ0adFnk",
+      "startTime": 0,
+      "triggerIntervalId": "recover-post-long-pyramids",
+      "endIntervalId": "recover-post-long-pyramids",
+      "endOffset": 49
+    },
+    {
+      "id": "video-drummer-boy",
+      "name": "Drummer Boy",
+      "youtubeUrl": "https://www.youtube.com/watch?v=BjpdC2bcjiY",
+      "startTime": 15,
+      "triggerIntervalId": "recover-post-long-pyramids",
+      "triggerOffset": 49,
+      "endIntervalId": "final-fast-z3-block-final-alternating-rep-2",
+      "endOffset": 24
+    },
+    {
+      "id": "video-i-ll-be-home",
+      "name": "I'll Be Home",
+      "youtubeUrl": "https://www.youtube.com/watch?v=jtSQAltnJjo",
+      "startTime": 0,
+      "triggerIntervalId": "final-fast-z3-block-final-alternating-rep-2",
+      "triggerOffset": 24,
+      "endIntervalId": "thankful-tt",
+      "endOffset": 174
+    },
+    {
+      "id": "video-ring-the-bells",
+      "name": "Ring the Bells",
+      "youtubeUrl": "https://www.youtube.com/watch?v=xF6KmrOTbCY",
+      "startTime": 0,
+      "triggerIntervalId": "thankful-tt",
+      "triggerOffset": 174,
+      "endIntervalId": "spindown"
+    }
+  ],
   "sequence": [
     {
       "type": "interval",
