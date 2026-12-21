@@ -3,6 +3,194 @@
   "name": "Sleigh Pull",
   "description": "60-minute holiday-themed workout featuring progressive 'sleigh pull' intervals with varying cadences and power zones",
   "theme": "christmas",
+  "videos": [
+    {
+      "id": "video-do-a-little-good",
+      "name": "Do A Little Good",
+      "youtubeUrl": "https://www.youtube.com/watch?v=As_Sp64ahlA",
+      "startTime": 0,
+      "triggerIntervalId": "easy-spin",
+      "endIntervalId": "easy-spin",
+      "endOffset": 211
+    },
+    {
+      "id": "video-naughty-list",
+      "name": "Naughty List",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pqR7bomq_P0",
+      "startTime": 0,
+      "triggerIntervalId": "easy-spin",
+      "triggerOffset": 211,
+      "endIntervalId": "build1",
+      "endOffset": 178
+    },
+    {
+      "id": "video-winter-wonderland",
+      "name": "Winter Wonderland",
+      "youtubeUrl": "https://www.youtube.com/watch?v=I5Ngx3OuNJc",
+      "startTime": 0,
+      "triggerIntervalId": "build1",
+      "triggerOffset": 178,
+      "endIntervalId": "recover1",
+      "endOffset": 9
+    },
+    {
+      "id": "video-feliz-navidad-trap-remix",
+      "name": "Feliz Navidad (Trap Remix)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8Ez9qDymNzw",
+      "startTime": 0,
+      "triggerIntervalId": "recover1",
+      "triggerOffset": 9,
+      "endIntervalId": "recover1",
+      "endOffset": 87
+    },
+    {
+      "id": "video-turn-it-up-fire-it-up-remix",
+      "name": "Turn It Up / Fire It Up - Remix",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3lXGbR58bcc",
+      "startTime": 0,
+      "triggerIntervalId": "recover1",
+      "triggerOffset": 87,
+      "endIntervalId": "recover2",
+      "endOffset": 15
+    },
+    {
+      "id": "video-gifts-for-me",
+      "name": "Gifts For Me",
+      "youtubeUrl": "https://www.youtube.com/watch?v=qwy9uvh_xtk",
+      "startTime": 0,
+      "triggerIntervalId": "recover2",
+      "triggerOffset": 15,
+      "endIntervalId": "pull-pretty-slow-block-sleigh-pulls-rep-1",
+      "endOffset": 35
+    },
+    {
+      "id": "video-let-it-rock-album-version-edited",
+      "name": "Let It Rock - Album Version (Edited)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=u0n4eMGXAyk",
+      "startTime": 0,
+      "triggerIntervalId": "pull-pretty-slow-block-sleigh-pulls-rep-1",
+      "triggerOffset": 35,
+      "endIntervalId": "pull-actually-slow-block-sleigh-pulls-rep-1",
+      "endOffset": 16
+    },
+    {
+      "id": "video-a-sky-full-of-stars",
+      "name": "A Sky Full of Stars",
+      "youtubeUrl": "https://www.youtube.com/watch?v=VPRjCeoBqrI",
+      "startTime": 0,
+      "triggerIntervalId": "pull-actually-slow-block-sleigh-pulls-rep-1",
+      "triggerOffset": 16,
+      "endIntervalId": "pull-fast-block-sleigh-pulls-rep-1",
+      "endOffset": 4
+    },
+    {
+      "id": "video-take-it-off",
+      "name": "Take It Off",
+      "youtubeUrl": "https://www.youtube.com/watch?v=nCvRT2sy5FE",
+      "startTime": 0,
+      "triggerIntervalId": "pull-fast-block-sleigh-pulls-rep-1",
+      "triggerOffset": 4,
+      "endIntervalId": "recover-set-block-sleigh-pulls-rep-1",
+      "endOffset": 36
+    },
+    {
+      "id": "video-christmas-is-here",
+      "name": "Christmas is Here",
+      "youtubeUrl": "https://www.youtube.com/watch?v=bxIc969qtYo",
+      "startTime": 60,
+      "triggerIntervalId": "recover-set-block-sleigh-pulls-rep-1",
+      "triggerOffset": 36,
+      "endIntervalId": "pull-pretty-slow-block-sleigh-pulls-rep-2",
+      "endOffset": 43
+    },
+    {
+      "id": "video-unholy-disclosure-remix",
+      "name": "Unholy - Disclosure Remix",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8xG-Kpw3Kbk",
+      "startTime": 30,
+      "triggerIntervalId": "pull-pretty-slow-block-sleigh-pulls-rep-2",
+      "triggerOffset": 43,
+      "endIntervalId": "pull-actually-slow-block-sleigh-pulls-rep-2",
+      "endOffset": 27
+    },
+    {
+      "id": "video-came-to-party-on-the-rooftop",
+      "name": "Came To Party On The Rooftop",
+      "youtubeUrl": "https://www.youtube.com/watch?v=nqYWm9Kh2-w",
+      "startTime": 0,
+      "triggerIntervalId": "pull-actually-slow-block-sleigh-pulls-rep-2",
+      "triggerOffset": 27,
+      "endIntervalId": "breather-block-sleigh-pulls-rep-2"
+    },
+    {
+      "id": "video-santa-baby",
+      "name": "Santa Baby",
+      "youtubeUrl": "https://www.youtube.com/watch?v=V7ntRaS8wAY",
+      "startTime": 0,
+      "triggerIntervalId": "pull-fast-block-sleigh-pulls-rep-2",
+      "endIntervalId": "recover-set-block-sleigh-pulls-rep-2",
+      "endOffset": 28
+    },
+    {
+      "id": "video-jingle-bell-rock",
+      "name": "Jingle Bell Rock",
+      "youtubeUrl": "https://www.youtube.com/watch?v=kc-b6o8suzg",
+      "startTime": 0,
+      "triggerIntervalId": "recover-set-block-sleigh-pulls-rep-2",
+      "triggerOffset": 28,
+      "endIntervalId": "pull-pretty-slow-block-sleigh-pulls-rep-3",
+      "endOffset": 21
+    },
+    {
+      "id": "video-victorious",
+      "name": "Victorious",
+      "youtubeUrl": "https://www.youtube.com/watch?v=PZDg_MLmp7M",
+      "startTime": 0,
+      "triggerIntervalId": "pull-pretty-slow-block-sleigh-pulls-rep-3",
+      "triggerOffset": 21,
+      "endIntervalId": "pull-actually-slow-block-sleigh-pulls-rep-3",
+      "endOffset": 36
+    },
+    {
+      "id": "video-body-talks",
+      "name": "Body Talks",
+      "youtubeUrl": "https://www.youtube.com/watch?v=GcvBnhq0lFA",
+      "startTime": 0,
+      "triggerIntervalId": "pull-actually-slow-block-sleigh-pulls-rep-3",
+      "triggerOffset": 36,
+      "endIntervalId": "pull-really-slow-block-sleigh-pulls-rep-3",
+      "endOffset": 83
+    },
+    {
+      "id": "video-feliz-navidad-metal-version",
+      "name": "Feliz Navidad (Metal Version)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=OpRs7Hsp7K0",
+      "startTime": 0,
+      "triggerIntervalId": "pull-really-slow-block-sleigh-pulls-rep-3",
+      "triggerOffset": 83,
+      "endIntervalId": "recover-set-block-sleigh-pulls-rep-3",
+      "endOffset": 23
+    },
+    {
+      "id": "video-holidays",
+      "name": "Holidays",
+      "youtubeUrl": "https://www.youtube.com/watch?v=2nzAxt27aDI",
+      "startTime": 0,
+      "triggerIntervalId": "recover-set-block-sleigh-pulls-rep-3",
+      "triggerOffset": 23,
+      "endIntervalId": "spindown1",
+      "endOffset": 28
+    },
+    {
+      "id": "video-under-the-mistletoe",
+      "name": "Under The Mistletoe",
+      "youtubeUrl": "https://www.youtube.com/watch?v=KnbqzkC3i9k",
+      "startTime": 0,
+      "triggerIntervalId": "spindown1",
+      "triggerOffset": 28,
+      "endIntervalId": "spindown3"
+    }
+  ],
   "sequence": [
     {
       "type": "interval",
