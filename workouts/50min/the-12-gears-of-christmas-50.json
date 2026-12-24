@@ -1,0 +1,898 @@
+{
+  "id": "the-12-gears-of-christmas-50",
+  "name": "The 12 Gears of Christmas",
+  "description": "Each verse adds a cycling gift. Discover the next verse when recovery begins, then count down in 20-second steps. Recover in Z1 for 50 seconds after Days 1–3 and 5–7, 90 seconds after Days 4 and 8, and 60 seconds after Days 9–11. Finish with three easy minutes in Z1.",
+  "theme": "christmas",
+  "totalDuration": 3000,
+  "sequence": [
+    {
+      "type": "interval",
+      "id": "easy-roll",
+      "name": "Easy roll",
+      "duration": 180,
+      "powerZone": "Z1",
+      "cadence": 80,
+      "notes": "Relax your shoulders. Find a smooth rhythm."
+    },
+    {
+      "type": "interval",
+      "id": "warmup-build",
+      "name": "Build gradually",
+      "duration": 180,
+      "powerZone": "Z2",
+      "cadence": 85,
+      "notes": "Add resistance a little at a time."
+    },
+    {
+      "type": "interval",
+      "id": "warmup-tempo",
+      "name": "Find tempo",
+      "duration": 120,
+      "powerZone": "Z3",
+      "cadence": 90,
+      "notes": "Find tempo. Two short rehearsals next."
+    },
+    {
+      "type": "interval",
+      "id": "climb-primer",
+      "name": "Strength primer",
+      "duration": 20,
+      "powerZone": "Z4",
+      "cadence": 75,
+      "notes": "Out of the saddle. Hold a steady 75 rpm."
+    },
+    {
+      "type": "interval",
+      "id": "first-reset",
+      "name": "Easy roll",
+      "duration": 40,
+      "powerZone": "Z1",
+      "notes": "Ease off. Let the legs loosen up."
+    },
+    {
+      "type": "interval",
+      "id": "speed-primer",
+      "name": "Speed primer",
+      "duration": 20,
+      "powerZone": "Z4",
+      "cadence": 100,
+      "notes": "Quick feet. Stay smooth at 100 rpm."
+    },
+    {
+      "type": "interval",
+      "id": "count-in",
+      "name": "Ready for Day 1",
+      "duration": 40,
+      "powerZone": "Z1",
+      "notes": "One gift to start. Sprint for green!"
+    },
+    {
+      "type": "block",
+      "id": "day-1",
+      "name": "Day 1",
+      "repetitions": 1,
+      "revealOnPreviousInterval": true,
+      "intervals": [
+        {
+          "id": "day-1-gift-1",
+          "name": "1 Green Jersey",
+          "duration": 20,
+          "powerZone": "Z5",
+          "cadence": 100,
+          "notes": "Sprint for the green jersey at 100 rpm!"
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "recover-1",
+      "name": "Ready for Day 2",
+      "duration": 50,
+      "powerZone": "Z1",
+      "notes": "Next, a lead-out before the sprint."
+    },
+    {
+      "type": "block",
+      "id": "day-2",
+      "name": "Day 2",
+      "repetitions": 1,
+      "revealOnPreviousInterval": true,
+      "intervals": [
+        {
+          "id": "day-2-gift-2",
+          "name": "2 Lead-Out Riders",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 95,
+          "notes": "Lead out your sprinter at threshold."
+        },
+        {
+          "id": "day-2-gift-1",
+          "name": "1 Green Jersey",
+          "duration": 20,
+          "powerZone": "Z5",
+          "cadence": 100,
+          "notes": "Sprint for the green jersey at 100 rpm!"
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "recover-2",
+      "name": "Ready for Day 3",
+      "duration": 50,
+      "powerZone": "Z1",
+      "notes": "Three domestiques set the tempo next."
+    },
+    {
+      "type": "block",
+      "id": "day-3",
+      "name": "Day 3",
+      "repetitions": 1,
+      "revealOnPreviousInterval": true,
+      "intervals": [
+        {
+          "id": "day-3-gift-3",
+          "name": "3 Domestiques",
+          "duration": 20,
+          "powerZone": "Z3",
+          "cadence": 90,
+          "notes": "Take your pull. Set tempo for the team."
+        },
+        {
+          "id": "day-3-gift-2",
+          "name": "2 Lead-Out Riders",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 95,
+          "notes": "Lead out your sprinter at threshold."
+        },
+        {
+          "id": "day-3-gift-1",
+          "name": "1 Green Jersey",
+          "duration": 20,
+          "powerZone": "Z5",
+          "cadence": 100,
+          "notes": "Sprint for the green jersey at 100 rpm!"
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "recover-3",
+      "name": "Ready for Day 4",
+      "duration": 50,
+      "powerZone": "Z1",
+      "notes": "Listen for the lap bells. Start in Z2."
+    },
+    {
+      "type": "block",
+      "id": "day-4",
+      "name": "Day 4",
+      "repetitions": 1,
+      "revealOnPreviousInterval": true,
+      "intervals": [
+        {
+          "id": "day-4-gift-4",
+          "name": "4 Lap Bells",
+          "duration": 20,
+          "powerZone": "Z2",
+          "cadence": 85,
+          "notes": "Hear the bell? Ease up for the last lap."
+        },
+        {
+          "id": "day-4-gift-3",
+          "name": "3 Domestiques",
+          "duration": 20,
+          "powerZone": "Z3",
+          "cadence": 90,
+          "notes": "Take your pull. Set tempo for the team."
+        },
+        {
+          "id": "day-4-gift-2",
+          "name": "2 Lead-Out Riders",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 95,
+          "notes": "Lead out your sprinter at threshold."
+        },
+        {
+          "id": "day-4-gift-1",
+          "name": "1 Green Jersey",
+          "duration": 20,
+          "powerZone": "Z5",
+          "cadence": 100,
+          "notes": "Sprint for the green jersey at 100 rpm!"
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "recover-4",
+      "name": "Ready for Day 5",
+      "duration": 90,
+      "powerZone": "Z1",
+      "notes": "Drink up. Load the gear for Gold Chainrings."
+    },
+    {
+      "type": "block",
+      "id": "day-5",
+      "name": "Day 5",
+      "repetitions": 1,
+      "revealOnPreviousInterval": true,
+      "intervals": [
+        {
+          "id": "day-5-gift-5",
+          "name": "5 Gold Chainrings",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 75,
+          "notes": "Out of the saddle! Drive the big ring."
+        },
+        {
+          "id": "day-5-gift-4",
+          "name": "4 Lap Bells",
+          "duration": 20,
+          "powerZone": "Z2",
+          "cadence": 85,
+          "notes": "Hear the bell? Ease up for the last lap."
+        },
+        {
+          "id": "day-5-gift-3",
+          "name": "3 Domestiques",
+          "duration": 20,
+          "powerZone": "Z3",
+          "cadence": 90,
+          "notes": "Take your pull. Set tempo for the team."
+        },
+        {
+          "id": "day-5-gift-2",
+          "name": "2 Lead-Out Riders",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 95,
+          "notes": "Lead out your sprinter at threshold."
+        },
+        {
+          "id": "day-5-gift-1",
+          "name": "1 Green Jersey",
+          "duration": 20,
+          "powerZone": "Z5",
+          "cadence": 100,
+          "notes": "Sprint for the green jersey at 100 rpm!"
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "recover-5",
+      "name": "Ready for Day 6",
+      "duration": 50,
+      "powerZone": "Z1",
+      "notes": "One gear heavier to start the climb."
+    },
+    {
+      "type": "block",
+      "id": "day-6",
+      "name": "Day 6",
+      "repetitions": 1,
+      "revealOnPreviousInterval": true,
+      "intervals": [
+        {
+          "id": "day-6-gift-6",
+          "name": "6 Gears a-Shifting",
+          "duration": 20,
+          "powerZone": "Z3+",
+          "cadence": 75,
+          "notes": "Shift up. Find 75 rpm for the climb."
+        },
+        {
+          "id": "day-6-gift-5",
+          "name": "5 Gold Chainrings",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 75,
+          "notes": "Out of the saddle! Drive the big ring."
+        },
+        {
+          "id": "day-6-gift-4",
+          "name": "4 Lap Bells",
+          "duration": 20,
+          "powerZone": "Z2",
+          "cadence": 85,
+          "notes": "Hear the bell? Ease up for the last lap."
+        },
+        {
+          "id": "day-6-gift-3",
+          "name": "3 Domestiques",
+          "duration": 20,
+          "powerZone": "Z3",
+          "cadence": 90,
+          "notes": "Take your pull. Set tempo for the team."
+        },
+        {
+          "id": "day-6-gift-2",
+          "name": "2 Lead-Out Riders",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 95,
+          "notes": "Lead out your sprinter at threshold."
+        },
+        {
+          "id": "day-6-gift-1",
+          "name": "1 Green Jersey",
+          "duration": 20,
+          "powerZone": "Z5",
+          "cadence": 100,
+          "notes": "Sprint for the green jersey at 100 rpm!"
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "recover-6",
+      "name": "Ready for Day 7",
+      "duration": 50,
+      "powerZone": "Z1",
+      "notes": "Find a wheel. Draft before the climb."
+    },
+    {
+      "type": "block",
+      "id": "day-7",
+      "name": "Day 7",
+      "repetitions": 1,
+      "revealOnPreviousInterval": true,
+      "intervals": [
+        {
+          "id": "day-7-gift-7",
+          "name": "7 Riders Drafting",
+          "duration": 20,
+          "powerZone": "Z2",
+          "cadence": 85,
+          "notes": "Catch the wheel ahead. Rest in the draft."
+        },
+        {
+          "id": "day-7-gift-6",
+          "name": "6 Gears a-Shifting",
+          "duration": 20,
+          "powerZone": "Z3+",
+          "cadence": 75,
+          "notes": "Shift up. Find 75 rpm for the climb."
+        },
+        {
+          "id": "day-7-gift-5",
+          "name": "5 Gold Chainrings",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 75,
+          "notes": "Out of the saddle! Drive the big ring."
+        },
+        {
+          "id": "day-7-gift-4",
+          "name": "4 Lap Bells",
+          "duration": 20,
+          "powerZone": "Z2",
+          "cadence": 85,
+          "notes": "Hear the bell? Ease up for the last lap."
+        },
+        {
+          "id": "day-7-gift-3",
+          "name": "3 Domestiques",
+          "duration": 20,
+          "powerZone": "Z3",
+          "cadence": 90,
+          "notes": "Take your pull. Set tempo for the team."
+        },
+        {
+          "id": "day-7-gift-2",
+          "name": "2 Lead-Out Riders",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 95,
+          "notes": "Lead out your sprinter at threshold."
+        },
+        {
+          "id": "day-7-gift-1",
+          "name": "1 Green Jersey",
+          "duration": 20,
+          "powerZone": "Z5",
+          "cadence": 100,
+          "notes": "Sprint for the green jersey at 100 rpm!"
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "recover-7",
+      "name": "Ready for Day 8",
+      "duration": 50,
+      "powerZone": "Z1",
+      "notes": "Next, turn the cranks at a heavy 75."
+    },
+    {
+      "type": "block",
+      "id": "day-8",
+      "name": "Day 8",
+      "repetitions": 1,
+      "revealOnPreviousInterval": true,
+      "intervals": [
+        {
+          "id": "day-8-gift-8",
+          "name": "8 Cranks a-Turning",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 75,
+          "notes": "Add a gear. Drive the cranks at 75."
+        },
+        {
+          "id": "day-8-gift-7",
+          "name": "7 Riders Drafting",
+          "duration": 20,
+          "powerZone": "Z2",
+          "cadence": 85,
+          "notes": "Catch the wheel ahead. Rest in the draft."
+        },
+        {
+          "id": "day-8-gift-6",
+          "name": "6 Gears a-Shifting",
+          "duration": 20,
+          "powerZone": "Z3+",
+          "cadence": 75,
+          "notes": "Shift up. Find 75 rpm for the climb."
+        },
+        {
+          "id": "day-8-gift-5",
+          "name": "5 Gold Chainrings",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 75,
+          "notes": "Out of the saddle! Drive the big ring."
+        },
+        {
+          "id": "day-8-gift-4",
+          "name": "4 Lap Bells",
+          "duration": 20,
+          "powerZone": "Z2",
+          "cadence": 85,
+          "notes": "Hear the bell? Ease up for the last lap."
+        },
+        {
+          "id": "day-8-gift-3",
+          "name": "3 Domestiques",
+          "duration": 20,
+          "powerZone": "Z3",
+          "cadence": 90,
+          "notes": "Take your pull. Set tempo for the team."
+        },
+        {
+          "id": "day-8-gift-2",
+          "name": "2 Lead-Out Riders",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 95,
+          "notes": "Lead out your sprinter at threshold."
+        },
+        {
+          "id": "day-8-gift-1",
+          "name": "1 Green Jersey",
+          "duration": 20,
+          "powerZone": "Z5",
+          "cadence": 100,
+          "notes": "Sprint for the green jersey at 100 rpm!"
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "recover-8",
+      "name": "Ready for Day 9",
+      "duration": 90,
+      "powerZone": "Z1",
+      "notes": "Take a drink. Get ready to dance uphill."
+    },
+    {
+      "type": "block",
+      "id": "day-9",
+      "name": "Day 9",
+      "repetitions": 1,
+      "revealOnPreviousInterval": true,
+      "intervals": [
+        {
+          "id": "day-9-gift-9",
+          "name": "9 Climbers Dancing",
+          "duration": 20,
+          "powerZone": "Z3",
+          "cadence": 75,
+          "notes": "Out of the saddle. Dance lightly uphill."
+        },
+        {
+          "id": "day-9-gift-8",
+          "name": "8 Cranks a-Turning",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 75,
+          "notes": "Add a gear. Drive the cranks at 75."
+        },
+        {
+          "id": "day-9-gift-7",
+          "name": "7 Riders Drafting",
+          "duration": 20,
+          "powerZone": "Z2",
+          "cadence": 85,
+          "notes": "Catch the wheel ahead. Rest in the draft."
+        },
+        {
+          "id": "day-9-gift-6",
+          "name": "6 Gears a-Shifting",
+          "duration": 20,
+          "powerZone": "Z3+",
+          "cadence": 75,
+          "notes": "Shift up. Find 75 rpm for the climb."
+        },
+        {
+          "id": "day-9-gift-5",
+          "name": "5 Gold Chainrings",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 75,
+          "notes": "Out of the saddle! Drive the big ring."
+        },
+        {
+          "id": "day-9-gift-4",
+          "name": "4 Lap Bells",
+          "duration": 20,
+          "powerZone": "Z2",
+          "cadence": 85,
+          "notes": "Hear the bell? Ease up for the last lap."
+        },
+        {
+          "id": "day-9-gift-3",
+          "name": "3 Domestiques",
+          "duration": 20,
+          "powerZone": "Z3",
+          "cadence": 90,
+          "notes": "Take your pull. Set tempo for the team."
+        },
+        {
+          "id": "day-9-gift-2",
+          "name": "2 Lead-Out Riders",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 95,
+          "notes": "Lead out your sprinter at threshold."
+        },
+        {
+          "id": "day-9-gift-1",
+          "name": "1 Green Jersey",
+          "duration": 20,
+          "powerZone": "Z5",
+          "cadence": 100,
+          "notes": "Sprint for the green jersey at 100 rpm!"
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "recover-9",
+      "name": "Ready for Day 10",
+      "duration": 60,
+      "powerZone": "Z1",
+      "notes": "Attack for 20 seconds, then dance for 20."
+    },
+    {
+      "type": "block",
+      "id": "day-10",
+      "name": "Day 10",
+      "repetitions": 1,
+      "revealOnPreviousInterval": true,
+      "intervals": [
+        {
+          "id": "day-10-gift-10",
+          "name": "10 Racers Attacking",
+          "duration": 20,
+          "powerZone": "Z5",
+          "cadence": 75,
+          "notes": "Out of the saddle! Launch the attack."
+        },
+        {
+          "id": "day-10-gift-9",
+          "name": "9 Climbers Dancing",
+          "duration": 20,
+          "powerZone": "Z3",
+          "cadence": 75,
+          "notes": "Stay out of the saddle. Dance uphill in Z3."
+        },
+        {
+          "id": "day-10-gift-8",
+          "name": "8 Cranks a-Turning",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 75,
+          "notes": "Add a gear. Drive the cranks at 75."
+        },
+        {
+          "id": "day-10-gift-7",
+          "name": "7 Riders Drafting",
+          "duration": 20,
+          "powerZone": "Z2",
+          "cadence": 85,
+          "notes": "Catch the wheel ahead. Rest in the draft."
+        },
+        {
+          "id": "day-10-gift-6",
+          "name": "6 Gears a-Shifting",
+          "duration": 20,
+          "powerZone": "Z3+",
+          "cadence": 75,
+          "notes": "Shift up. Find 75 rpm for the climb."
+        },
+        {
+          "id": "day-10-gift-5",
+          "name": "5 Gold Chainrings",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 75,
+          "notes": "Out of the saddle! Drive the big ring."
+        },
+        {
+          "id": "day-10-gift-4",
+          "name": "4 Lap Bells",
+          "duration": 20,
+          "powerZone": "Z2",
+          "cadence": 85,
+          "notes": "Hear the bell? Ease up for the last lap."
+        },
+        {
+          "id": "day-10-gift-3",
+          "name": "3 Domestiques",
+          "duration": 20,
+          "powerZone": "Z3",
+          "cadence": 90,
+          "notes": "Take your pull. Set tempo for the team."
+        },
+        {
+          "id": "day-10-gift-2",
+          "name": "2 Lead-Out Riders",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 95,
+          "notes": "Lead out your sprinter at threshold."
+        },
+        {
+          "id": "day-10-gift-1",
+          "name": "1 Green Jersey",
+          "duration": 20,
+          "powerZone": "Z5",
+          "cadence": 100,
+          "notes": "Sprint for the green jersey at 100 rpm!"
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "recover-10",
+      "name": "Ready for Day 11",
+      "duration": 60,
+      "powerZone": "Z1",
+      "notes": "Roll easy before you launch the attack."
+    },
+    {
+      "type": "block",
+      "id": "day-11",
+      "name": "Day 11",
+      "repetitions": 1,
+      "revealOnPreviousInterval": true,
+      "intervals": [
+        {
+          "id": "day-11-gift-11",
+          "name": "11 Wheels a-Rolling",
+          "duration": 20,
+          "powerZone": "Z2",
+          "cadence": 85,
+          "notes": "Let the wheels roll. Ease back to Z2."
+        },
+        {
+          "id": "day-11-gift-10",
+          "name": "10 Racers Attacking",
+          "duration": 20,
+          "powerZone": "Z5",
+          "cadence": 75,
+          "notes": "Out of the saddle! Launch the attack."
+        },
+        {
+          "id": "day-11-gift-9",
+          "name": "9 Climbers Dancing",
+          "duration": 20,
+          "powerZone": "Z3",
+          "cadence": 75,
+          "notes": "Stay out of the saddle. Dance uphill in Z3."
+        },
+        {
+          "id": "day-11-gift-8",
+          "name": "8 Cranks a-Turning",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 75,
+          "notes": "Add a gear. Drive the cranks at 75."
+        },
+        {
+          "id": "day-11-gift-7",
+          "name": "7 Riders Drafting",
+          "duration": 20,
+          "powerZone": "Z2",
+          "cadence": 85,
+          "notes": "Catch the wheel ahead. Rest in the draft."
+        },
+        {
+          "id": "day-11-gift-6",
+          "name": "6 Gears a-Shifting",
+          "duration": 20,
+          "powerZone": "Z3+",
+          "cadence": 75,
+          "notes": "Shift up. Find 75 rpm for the climb."
+        },
+        {
+          "id": "day-11-gift-5",
+          "name": "5 Gold Chainrings",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 75,
+          "notes": "Out of the saddle! Drive the big ring."
+        },
+        {
+          "id": "day-11-gift-4",
+          "name": "4 Lap Bells",
+          "duration": 20,
+          "powerZone": "Z2",
+          "cadence": 85,
+          "notes": "Hear the bell? Ease up for the last lap."
+        },
+        {
+          "id": "day-11-gift-3",
+          "name": "3 Domestiques",
+          "duration": 20,
+          "powerZone": "Z3",
+          "cadence": 90,
+          "notes": "Take your pull. Set tempo for the team."
+        },
+        {
+          "id": "day-11-gift-2",
+          "name": "2 Lead-Out Riders",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 95,
+          "notes": "Lead out your sprinter at threshold."
+        },
+        {
+          "id": "day-11-gift-1",
+          "name": "1 Green Jersey",
+          "duration": 20,
+          "powerZone": "Z5",
+          "cadence": 100,
+          "notes": "Sprint for the green jersey at 100 rpm!"
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "recover-11",
+      "name": "Ready for Day 12",
+      "duration": 60,
+      "powerZone": "Z1",
+      "notes": "Last verse. The sprinters get one Z6 burst."
+    },
+    {
+      "type": "block",
+      "id": "day-12",
+      "name": "Day 12",
+      "repetitions": 1,
+      "revealOnPreviousInterval": true,
+      "intervals": [
+        {
+          "id": "day-12-gift-12",
+          "name": "12 Sprinters Sprinting",
+          "duration": 20,
+          "powerZone": "Z6",
+          "cadence": 100,
+          "notes": "Jump with the sprinters! One Z6 burst."
+        },
+        {
+          "id": "day-12-gift-11",
+          "name": "11 Wheels a-Rolling",
+          "duration": 20,
+          "powerZone": "Z2",
+          "cadence": 85,
+          "notes": "Let the wheels roll. Ease back to Z2."
+        },
+        {
+          "id": "day-12-gift-10",
+          "name": "10 Racers Attacking",
+          "duration": 20,
+          "powerZone": "Z5",
+          "cadence": 75,
+          "notes": "Out of the saddle! Launch the attack."
+        },
+        {
+          "id": "day-12-gift-9",
+          "name": "9 Climbers Dancing",
+          "duration": 20,
+          "powerZone": "Z3",
+          "cadence": 75,
+          "notes": "Stay out of the saddle. Dance uphill in Z3."
+        },
+        {
+          "id": "day-12-gift-8",
+          "name": "8 Cranks a-Turning",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 75,
+          "notes": "Add a gear. Drive the cranks at 75."
+        },
+        {
+          "id": "day-12-gift-7",
+          "name": "7 Riders Drafting",
+          "duration": 20,
+          "powerZone": "Z2",
+          "cadence": 85,
+          "notes": "Catch the wheel ahead. Rest in the draft."
+        },
+        {
+          "id": "day-12-gift-6",
+          "name": "6 Gears a-Shifting",
+          "duration": 20,
+          "powerZone": "Z3+",
+          "cadence": 75,
+          "notes": "Shift up. Find 75 rpm for the climb."
+        },
+        {
+          "id": "day-12-gift-5",
+          "name": "5 Gold Chainrings",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 75,
+          "notes": "Out of the saddle! Drive the big ring."
+        },
+        {
+          "id": "day-12-gift-4",
+          "name": "4 Lap Bells",
+          "duration": 20,
+          "powerZone": "Z2",
+          "cadence": 85,
+          "notes": "Hear the bell? Ease up for the last lap."
+        },
+        {
+          "id": "day-12-gift-3",
+          "name": "3 Domestiques",
+          "duration": 20,
+          "powerZone": "Z3",
+          "cadence": 90,
+          "notes": "Take your pull. Set tempo for the team."
+        },
+        {
+          "id": "day-12-gift-2",
+          "name": "2 Lead-Out Riders",
+          "duration": 20,
+          "powerZone": "Z4",
+          "cadence": 95,
+          "notes": "Lead out your sprinter at threshold."
+        },
+        {
+          "id": "day-12-gift-1",
+          "name": "1 Green Jersey",
+          "duration": 20,
+          "powerZone": "Z5",
+          "cadence": 100,
+          "notes": "Last sprint! Bring home the green jersey."
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "id": "cooldown",
+      "name": "Merry Christmas!",
+      "duration": 180,
+      "powerZone": "Z1",
+      "notes": "Ride easy. Let your breathing settle."
+    }
+  ]
+}

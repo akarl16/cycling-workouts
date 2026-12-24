@@ -94,6 +94,18 @@ Blocks allow repeating a set of intervals multiple times:
 
 **Note**: Intervals inside blocks use the standard `WorkoutInterval` format without the `type` field.
 
+### Revealing a block during recovery
+
+Set `"revealOnPreviousInterval": true` on a block to hide its efforts until the
+interval immediately before it begins. For example, a 90-second recovery before
+the block gives riders the full 90 seconds to preview it. All repetitions appear
+together in the workout profile and zone totals. Coming Up shows the usual block
+summary. The duration stays visible throughout.
+
+This setting takes precedence over `hidden` inside that block. For a block with
+no preceding interval, the efforts are visible from the start. Omit the flag
+to keep the usual behavior, including the ten-second preview for hidden efforts.
+
 ## Legacy Format (intervals + blocks)
 
 The original format uses two separate arrays:

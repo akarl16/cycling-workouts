@@ -397,7 +397,6 @@
       "required": ["id", "intervalType", "playlistId"],
       "additionalProperties": false
     },
-  "definitions": {
     "WorkoutInterval": {
       "type": "object",
       "description": "Individual workout interval with power zone and cadence targets",
@@ -623,6 +622,11 @@
           "type": "boolean",
           "description": "Hide every interval in the block as ??? until just before it starts",
           "default": false
+        },
+        "revealOnPreviousInterval": {
+          "type": "boolean",
+          "description": "Hide this entire block until the preceding interval starts, then reveal all repetitions together.",
+          "default": false
         }
       },
       "required": [
@@ -847,6 +851,11 @@
         "hidden": {
           "type": "boolean",
           "description": "Hide every interval in the block as ??? until just before it starts",
+          "default": false
+        },
+        "revealOnPreviousInterval": {
+          "type": "boolean",
+          "description": "Hide this entire block until the preceding interval starts, then reveal all repetitions together.",
           "default": false
         }
       },
