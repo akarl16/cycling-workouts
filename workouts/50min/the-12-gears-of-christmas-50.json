@@ -4,6 +4,186 @@
   "description": "Each verse adds a cycling gift. Discover the next verse when recovery begins, then count down in 20-second steps. Recover in Z1 for 50 seconds after Days 1–3 and 5–7, 90 seconds after Days 4 and 8, and 60 seconds after Days 9–11. Finish with three easy minutes in Z1.",
   "theme": "christmas",
   "totalDuration": 3000,
+  "videos": [
+    {
+      "id": "video-carol-of-the-bells-epic-cover",
+      "name": "Carol of the Bells - Epic Cover",
+      "youtubeUrl": "https://www.youtube.com/watch?v=iDnVEC56-oo",
+      "startTime": 5,
+      "triggerIntervalId": "easy-roll",
+      "endIntervalId": "easy-roll",
+      "endOffset": 162
+    },
+    {
+      "id": "video-jingle-with-you",
+      "name": "Jingle With You",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_BdsblRfUY8",
+      "startTime": 0,
+      "triggerIntervalId": "easy-roll",
+      "triggerOffset": 162,
+      "endIntervalId": "warmup-build",
+      "endOffset": 164
+    },
+    {
+      "id": "video-all-over-the-world-new-version",
+      "name": "All over the World - New Version",
+      "youtubeUrl": "https://www.youtube.com/watch?v=5pBcBr8HaHs",
+      "startTime": 0,
+      "triggerIntervalId": "warmup-build",
+      "triggerOffset": 164,
+      "endIntervalId": "count-in",
+      "endOffset": 4
+    },
+    {
+      "id": "video-where-are-you-christmas",
+      "name": "Where Are You Christmas?",
+      "youtubeUrl": "https://www.youtube.com/watch?v=emQR5uPavic",
+      "startTime": 13,
+      "triggerIntervalId": "count-in",
+      "triggerOffset": 4,
+      "endIntervalId": "recover-2",
+      "endOffset": 33
+    },
+    {
+      "id": "video-it-feels-like-christmas-spotify-singles-holiday",
+      "name": "It Feels Like Christmas (Spotify Singles Holiday)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Ho4hK7udR34",
+      "startTime": 0,
+      "triggerIntervalId": "recover-2",
+      "triggerOffset": 33,
+      "endIntervalId": "recover-3",
+      "endOffset": 47
+    },
+    {
+      "id": "video-deck-the-halls",
+      "name": "Deck The Halls",
+      "youtubeUrl": "https://www.youtube.com/watch?v=cqZXX7oRCNo",
+      "startTime": 0,
+      "triggerIntervalId": "recover-3",
+      "triggerOffset": 47,
+      "endIntervalId": "recover-4",
+      "endOffset": 2
+    },
+    {
+      "id": "video-dynamite-holiday-remix",
+      "name": "Dynamite - Holiday Remix",
+      "youtubeUrl": "https://www.youtube.com/watch?v=y8pTFwksO7s",
+      "startTime": 0,
+      "triggerIntervalId": "recover-4",
+      "triggerOffset": 2,
+      "endIntervalId": "recover-5",
+      "endOffset": 15
+    },
+    {
+      "id": "video-you-make-it-feel-like-christmas",
+      "name": "You Make It Feel Like Christmas",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3ZT9_H4-hbM",
+      "startTime": 0,
+      "triggerIntervalId": "recover-5",
+      "triggerOffset": 15,
+      "endIntervalId": "day-6-gift-1-block-day-6-rep-1",
+      "endOffset": 12
+    },
+    {
+      "id": "video-little-saint-nick",
+      "name": "Little Saint Nick",
+      "youtubeUrl": "https://www.youtube.com/watch?v=C7fmQzLHSOg",
+      "startTime": 0,
+      "triggerIntervalId": "day-6-gift-1-block-day-6-rep-1",
+      "triggerOffset": 12,
+      "endIntervalId": "recover-7",
+      "endOffset": 6
+    },
+    {
+      "id": "video-turn-up-ye-merry-gentlemen",
+      "name": "Turn Up Ye Merry Gentlemen",
+      "youtubeUrl": "https://www.youtube.com/watch?v=jST3ljkeQBY",
+      "startTime": 0,
+      "triggerIntervalId": "recover-7",
+      "triggerOffset": 6,
+      "endIntervalId": "recover-8",
+      "endOffset": 3
+    },
+    {
+      "id": "video-carol-of-the-bells",
+      "name": "Carol Of The Bells",
+      "youtubeUrl": "https://www.youtube.com/watch?v=EKkzbbLYPuI",
+      "startTime": 0,
+      "triggerIntervalId": "recover-8",
+      "triggerOffset": 3,
+      "endIntervalId": "day-9-gift-6-block-day-9-rep-1",
+      "endOffset": 9
+    },
+    {
+      "id": "video-run-rudolph-run",
+      "name": "Run, Rudolph, Run",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-n1GzuLalew",
+      "startTime": 0,
+      "triggerIntervalId": "day-9-gift-6-block-day-9-rep-1",
+      "triggerOffset": 9,
+      "endIntervalId": "recover-9",
+      "endOffset": 17
+    },
+    {
+      "id": "video-all-i-really-want-for-christmas",
+      "name": "All I Really Want For Christmas",
+      "youtubeUrl": "https://www.youtube.com/watch?v=L0r6ocwGnMg",
+      "startTime": 21,
+      "triggerIntervalId": "recover-9",
+      "triggerOffset": 17,
+      "endIntervalId": "day-10-gift-5-block-day-10-rep-1",
+      "endOffset": 19
+    },
+    {
+      "id": "video-jingle-bell-rock",
+      "name": "Jingle Bell Rock",
+      "youtubeUrl": "https://www.youtube.com/watch?v=xSAIXAcdcS0",
+      "startTime": 21,
+      "triggerIntervalId": "day-10-gift-5-block-day-10-rep-1",
+      "triggerOffset": 19,
+      "endIntervalId": "recover-10",
+      "endOffset": 33
+    },
+    {
+      "id": "video-holiday-road-spotify-singles-holiday",
+      "name": "Holiday Road - Spotify Singles Holiday",
+      "youtubeUrl": "https://www.youtube.com/watch?v=eka10ROUMX4",
+      "startTime": 0,
+      "triggerIntervalId": "recover-10",
+      "triggerOffset": 33,
+      "endIntervalId": "day-11-gift-7-block-day-11-rep-1",
+      "endOffset": 8
+    },
+    {
+      "id": "video-snow-miser-heat-miser",
+      "name": "Snow Miser/Heat Miser",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_SGlPnA_iCk",
+      "startTime": 7,
+      "triggerIntervalId": "day-11-gift-7-block-day-11-rep-1",
+      "triggerOffset": 8,
+      "endIntervalId": "recover-11",
+      "endOffset": 11
+    },
+    {
+      "id": "video-little-drummer-boy",
+      "name": "Little Drummer Boy",
+      "youtubeUrl": "https://www.youtube.com/watch?v=NzEX3QMuVPM",
+      "startTime": 4,
+      "triggerIntervalId": "recover-11",
+      "triggerOffset": 11,
+      "endIntervalId": "day-12-gift-1-block-day-12-rep-1",
+      "endOffset": 9
+    },
+    {
+      "id": "video-ripple-cut-song",
+      "name": "Ripple (Cut Song)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=SdjfxxxQmWo",
+      "startTime": 0,
+      "triggerIntervalId": "day-12-gift-1-block-day-12-rep-1",
+      "triggerOffset": 9,
+      "endIntervalId": "cooldown"
+    }
+  ],
   "sequence": [
     {
       "type": "interval",

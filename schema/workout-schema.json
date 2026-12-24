@@ -906,6 +906,17 @@
           "type": "string",
           "description": "Optional interval ID where the video should stop (defaults to end of triggerIntervalId)"
         },
+        "triggerOffset": {
+          "type": "number",
+          "description": "Seconds into the trigger interval at which the video starts. Ignored when intervalIds is used.",
+          "minimum": 0,
+          "default": 0
+        },
+        "endOffset": {
+          "type": "number",
+          "description": "Seconds into the end interval at which the video stops. Defaults to the end of the interval. Ignored when intervalIds is used.",
+          "minimum": 0
+        },
         "intervalIds": {
           "type": "array",
           "description": "Array of interval IDs during which the video should play",
