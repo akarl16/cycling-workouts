@@ -3,6 +3,286 @@
   "name": "Resolve to Ride",
   "description": "90-minute progressive workout with repeating threshold/tempo/VO2 intervals and TT finishes",
   "totalDuration": 5400,
+  "videos": [
+    {
+      "id": "video-why-can-t-this-be-love",
+      "name": "Why Can't This Be Love",
+      "youtubeUrl": "https://www.youtube.com/watch?v=2oyseyukqzc",
+      "startTime": 0,
+      "triggerIntervalId": "i001",
+      "endIntervalId": "i001",
+      "endOffset": 217
+    },
+    {
+      "id": "video-all-that-glitters",
+      "name": "All That Glitters",
+      "youtubeUrl": "https://www.youtube.com/watch?v=4_JzWjIeRj8",
+      "startTime": 0,
+      "triggerIntervalId": "i001",
+      "triggerOffset": 217,
+      "endIntervalId": "i002",
+      "endOffset": 178
+    },
+    {
+      "id": "video-feel-alive",
+      "name": "Feel Alive",
+      "youtubeUrl": "https://www.youtube.com/watch?v=L_D44TNVLZg",
+      "startTime": 5,
+      "triggerIntervalId": "i002",
+      "triggerOffset": 178,
+      "endIntervalId": "i005",
+      "endOffset": 3
+    },
+    {
+      "id": "video-she-knows-with-akon-jaxx-vega-remix",
+      "name": "She Knows (with Akon) - Jaxx & Vega Remix",
+      "youtubeUrl": "https://www.youtube.com/watch?v=NtmIgxqKILQ",
+      "startTime": 0,
+      "triggerIntervalId": "i005",
+      "triggerOffset": 3,
+      "endIntervalId": "i009",
+      "endOffset": 56
+    },
+    {
+      "id": "video-boy-from-manchester",
+      "name": "Boy From Manchester",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WOZJ0FNGw7g",
+      "startTime": 0,
+      "triggerIntervalId": "i009",
+      "triggerOffset": 56,
+      "endIntervalId": "i012",
+      "endOffset": 3
+    },
+    {
+      "id": "video-titanium",
+      "name": "Titanium",
+      "youtubeUrl": "https://www.youtube.com/watch?v=2jq1LnkqBo4",
+      "startTime": 0,
+      "triggerIntervalId": "i012",
+      "triggerOffset": 3,
+      "endIntervalId": "i015",
+      "endOffset": 43
+    },
+    {
+      "id": "video-immortals",
+      "name": "Immortals",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Y4o_8zbelwY",
+      "startTime": 0,
+      "triggerIntervalId": "i015",
+      "triggerOffset": 43,
+      "endIntervalId": "i017",
+      "endOffset": 52
+    },
+    {
+      "id": "video-higher-state",
+      "name": "Higher State",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ZSw-MmwwvEo",
+      "startTime": 0,
+      "triggerIntervalId": "i017",
+      "triggerOffset": 52,
+      "endIntervalId": "i020",
+      "endOffset": 3
+    },
+    {
+      "id": "video-i-am",
+      "name": "I Am",
+      "youtubeUrl": "https://www.youtube.com/watch?v=USGXOlU9S8Y",
+      "startTime": 2,
+      "triggerIntervalId": "i020",
+      "triggerOffset": 3,
+      "endIntervalId": "i021",
+      "endOffset": 116
+    },
+    {
+      "id": "video-fuel-remastered",
+      "name": "Fuel (Remastered)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=G1cjHbXdU0s",
+      "startTime": 0,
+      "triggerIntervalId": "i021",
+      "triggerOffset": 116,
+      "endIntervalId": "i026",
+      "endOffset": 15
+    },
+    {
+      "id": "video-get-free",
+      "name": "Get Free",
+      "youtubeUrl": "https://www.youtube.com/watch?v=jQBxILu0HKQ",
+      "startTime": 3,
+      "triggerIntervalId": "i026",
+      "triggerOffset": 15,
+      "endIntervalId": "i028",
+      "endOffset": 2
+    },
+    {
+      "id": "video-red-hearse",
+      "name": "Red Hearse",
+      "youtubeUrl": "https://www.youtube.com/watch?v=R6p_AmzfXQ4",
+      "startTime": 0,
+      "triggerIntervalId": "i028",
+      "triggerOffset": 2,
+      "endIntervalId": "i029",
+      "endOffset": 89
+    },
+    {
+      "id": "video-beauty-and-a-beat",
+      "name": "Beauty And A Beat",
+      "youtubeUrl": "https://www.youtube.com/watch?v=wHE6M5xEljA",
+      "startTime": 34,
+      "triggerIntervalId": "i029",
+      "triggerOffset": 89,
+      "endIntervalId": "i032",
+      "endOffset": 42
+    },
+    {
+      "id": "video-too-easy-from-twisters-the-album",
+      "name": "Too Easy (From Twisters: The Album)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=L-R1GdXCB0Y",
+      "startTime": 0,
+      "triggerIntervalId": "i032",
+      "triggerOffset": 42,
+      "endIntervalId": "i034",
+      "endOffset": 3
+    },
+    {
+      "id": "video-alright-alright-alright",
+      "name": "Alright, Alright, Alright",
+      "youtubeUrl": "https://www.youtube.com/watch?v=qfCqEycusVM",
+      "startTime": 0,
+      "triggerIntervalId": "i034",
+      "triggerOffset": 3,
+      "endIntervalId": "i035",
+      "endOffset": 87
+    },
+    {
+      "id": "video-gangsta-s-paradise",
+      "name": "Gangsta's Paradise",
+      "youtubeUrl": "https://www.youtube.com/watch?v=EXuslEZsrc4",
+      "startTime": 0,
+      "triggerIntervalId": "i035",
+      "triggerOffset": 87,
+      "endIntervalId": "i038",
+      "endOffset": 50
+    },
+    {
+      "id": "video-smooth-operator",
+      "name": "Smooth Operator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=hZ-aNa5IO4M",
+      "startTime": 81,
+      "triggerIntervalId": "i038",
+      "triggerOffset": 50,
+      "endIntervalId": "i041",
+      "endOffset": 2
+    },
+    {
+      "id": "video-you-gotta-be-marc-remix",
+      "name": "You Gotta Be - MARC Remix / Legacy (J.E Wrestletok Theme)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ILSTG_0dpc8",
+      "startTime": 107,
+      "triggerIntervalId": "i041",
+      "triggerOffset": 2,
+      "endIntervalId": "i043",
+      "endOffset": 59
+    },
+    {
+      "id": "video-believe",
+      "name": "Believe",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-9OEKb0g6sM",
+      "startTime": 0,
+      "triggerIntervalId": "i043",
+      "triggerOffset": 59,
+      "endIntervalId": "i045",
+      "endOffset": 57
+    },
+    {
+      "id": "video-your-idol",
+      "name": "Your Idol",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WsPq5bru778",
+      "startTime": 0,
+      "triggerIntervalId": "i045",
+      "triggerOffset": 57,
+      "endIntervalId": "i047",
+      "endOffset": 58
+    },
+    {
+      "id": "video-magic",
+      "name": "Magic",
+      "youtubeUrl": "https://www.youtube.com/watch?v=TsSv0kUmIJc",
+      "startTime": 0,
+      "triggerIntervalId": "i047",
+      "triggerOffset": 58,
+      "endIntervalId": "i049",
+      "endOffset": 89
+    },
+    {
+      "id": "video-hero-of-the-day-live-with-the-sfso",
+      "name": "Hero Of The Day - Live with the SFSO",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8w-tAA5psKI",
+      "startTime": 0,
+      "triggerIntervalId": "i049",
+      "triggerOffset": 89,
+      "endIntervalId": "i050",
+      "endOffset": 273
+    },
+    {
+      "id": "video-subspace-rhapsody-end-credit-medley",
+      "name": "Subspace Rhapsody End Credit Medley",
+      "youtubeUrl": "https://www.youtube.com/watch?v=OS2VhlkFmRQ",
+      "startTime": 6,
+      "triggerIntervalId": "i050",
+      "triggerOffset": 273,
+      "endIntervalId": "i052",
+      "endOffset": 1
+    },
+    {
+      "id": "video-joy",
+      "name": "joy.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=lA7n7TwPDmw",
+      "startTime": 45,
+      "triggerIntervalId": "i052",
+      "triggerOffset": 1,
+      "endIntervalId": "i057",
+      "endOffset": 31
+    },
+    {
+      "id": "video-night-in-paris",
+      "name": "Night in Paris",
+      "youtubeUrl": "https://www.youtube.com/watch?v=gmGJ4BaBvfY",
+      "startTime": 60,
+      "triggerIntervalId": "i057",
+      "triggerOffset": 31,
+      "endIntervalId": "i059",
+      "endOffset": 2
+    },
+    {
+      "id": "video-bring-me-to-life",
+      "name": "Bring Me To Life",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3YxaaGgTQYM",
+      "startTime": 6,
+      "triggerIntervalId": "i059",
+      "triggerOffset": 2,
+      "endIntervalId": "i059",
+      "endOffset": 228
+    },
+    {
+      "id": "video-auld-lang-syne",
+      "name": "Auld Lang Syne",
+      "youtubeUrl": "https://www.youtube.com/watch?v=FuzyX3q1crY",
+      "startTime": 60,
+      "triggerIntervalId": "i059",
+      "triggerOffset": 228,
+      "endIntervalId": "i060",
+      "endOffset": 85
+    },
+    {
+      "id": "video-small-things",
+      "name": "Small Things",
+      "youtubeUrl": "https://www.youtube.com/watch?v=VqOnJSbT2Jg",
+      "startTime": 10,
+      "triggerIntervalId": "i060",
+      "triggerOffset": 85,
+      "endIntervalId": "i061"
+    }
+  ],
   "sequence": [
     { "type": "interval", "id": "i001", "name": "Easy", "duration": 300, "powerZone": "Z1" },
     { "type": "interval", "id": "i002", "name": "Active", "duration": 240, "powerZone": "Z2" },
